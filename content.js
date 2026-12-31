@@ -1,124 +1,815 @@
 window.REVIEW_PAGES = [
   {
-    n:1, section:'brand', title:'SOOKDAL', korean:'첫인상과 브랜드 포지셔닝', old:'원본 P.1 · P.5 · P.11', request:'외부 제안 · 표지 통합',
-    beforeTitle:'Logo cover / Brand image', before:['석재 텍스처와 로고만 있는 현재 표지','P.5와 P.11에서 같은 상차림 이미지 반복'],
-    after:'기존 그릴링 또는 소고기 사진을 표지의 중심으로 배치하고 로고와 한 줄 메시지를 결합합니다. 신규 대표 상차림 확정 후 촬영본으로 교체할 수 있습니다.',
-    headline:'SOOKDAL', subhead:'Premium Korean BBQ', copy:'A refined Korean dining experience.',
-    composition:'표지 이미지 75% · 브랜드 로고와 영문 메시지 25%. 기존의 차콜·골드 톤을 유지.',
-    images:[['tableside-grill','현재 브로셔의 그릴링 비주얼','표지 우선 후보 / 기존 이미지'],['beef-cut-one','보유 소고기 원육 사진','대체 표지 후보 / 부위 확인'],['brand-logo','숙달 기존 로고','현재 글로벌 로고 버전 확인']],
-    needs:['대표 상차림 구성 확정 후 실제 촬영','최종 로고 및 공식 영문 브랜드 표기'],
-    decision:'그릴링 장면과 소고기 이미지 중 우선 표지 후보 결정. 신규 상차림 확정 후 재검토.', layout:'hero'
+    "n": 1,
+    "section": "brand",
+    "title": "SOOKDAL",
+    "korean": "첫인상과 브랜드 포지셔닝",
+    "old": "원본 P.1 · P.5 · P.11",
+    "request": "외부 제안 · 표지 통합",
+    "beforeTitle": "Logo cover / Brand image",
+    "before": [
+      "석재 텍스처와 로고만 있는 현재 표지",
+      "P.5와 P.11에서 같은 상차림 이미지 반복"
+    ],
+    "after": "브랜드 로고와 고기가 불 위에서 익는 장면으로 프리미엄 한식 BBQ의 분위기를 즉시 전달합니다. 맛과 환대가 핵심인 브랜드라는 인상을 만듭니다.",
+    "headline": "SOOKDAL",
+    "subhead": "Premium Korean BBQ",
+    "copy": "Exceptional meat. Korean flavors. Thoughtful hospitality.",
+    "composition": "전체 지면의 오른쪽에 그릴링 한 장면, 왼쪽 로고와 짧은 메시지. 하단에 MASTER FRANCHISE OPPORTUNITIES 표기.",
+    "images": [
+      [
+        "tableside-grill",
+        "기존 브로셔의 테이블 그릴링",
+        "표지 우선 이미지"
+      ],
+      [
+        "cover-table",
+        "기존 브랜드 한상 비주얼",
+        "대체 표지 후보 · 현재 상차림과 구분"
+      ],
+      [
+        "brand-logo",
+        "브랜드 공식 표기 후보",
+        "기존 디자인 자료"
+      ]
+    ],
+    "needs": [
+      "최종 로고 원본과 표기 확인",
+      "신규 대표 상차림 확정·촬영 시 대체 표지 검토"
+    ],
+    "decision": "그릴링을 우선 표지로 사용하고 최종 촬영본 확보 후 대표 한상과 비교.",
+    "layout": "cover",
+    "ready": [
+      "기존 브로셔 그릴링 장면과 로고, 브랜드 영문 키워드 활용 가능."
+    ]
   },
   {
-    n:2, section:'brand', title:'Our Story', korean:'문래에서 시작한 브랜드의 성장', old:'원본 P.2 · P.3 · P.6 · P.12 연혁', request:'외부 제안 · 숙달의 시작과 브랜드 스토리',
-    beforeTitle:'FOBU KOREA / Our Brands / THE BRAND', before:['본사 및 여러 브랜드 소개 뒤 숙달이 등장','2014년 시작 및 성장 연혁의 근거가 지면에 제시되지 않음'],
-    after:'숙달의 시작, 성장, 국제적 확장을 한 페이지에 배치합니다. 당시 보도와 공개 문서에 근거한 시점만 채택합니다.',
-    headline:'From Seoul to the World', subhead:'A Korean BBQ brand built on craft and hospitality', copy:'Born in Seoul, SOOKDAL brings carefully selected meats, distinctive Korean flavors and thoughtful hospitality together. From its early restaurant in Mullae, the brand has introduced Korean BBQ to guests across international markets.',
-    composition:'짧은 브랜드 소개 + 가로 연혁. 초기 사진이 확보되면 문래점 1장, 국제 진출 사진 1장. 본사 소개는 작은 문장으로 축소.',
-    highlights:['2016 · First company-operated restaurant','2017 · Franchise business begins','2019 · International expansion documented','2020 · Tokyo Shinbashi opening','2022 · Jakarta opening reported'],
-    images:[['heritage-table','과거 숙달 테이블 촬영 이미지','브랜드 발전 과정의 참고 비주얼 / 초기 문래점 사진 아님'],['thailand-archive','과거 태국 메뉴판의 매장 이미지','해외 진출 이력 참고 / 현재 외관 여부 확인']],
-    needs:['초기 문래 직영점 사진 또는 당시 간판·메뉴판','2014년 표기의 근거 및 2016년 브랜드 론칭·직영점 개설과의 관계','2024년 글로벌 브랜드 전환에 대한 확정 연혁'],
-    decision:'2016년 직영점 개설과 2017년 가맹사업 개시를 기준점으로 채택할지 검토. 2014년 표기는 근거 확보 시 포함.', layout:'story', evidence:['E01','E02','E03','E04','E05']
+    "n": 2,
+    "section": "brand",
+    "title": "Our Story",
+    "korean": "문래에서 시작한 브랜드의 성장",
+    "old": "원본 P.2 · P.3 · P.6 · P.12 연혁",
+    "request": "외부 제안 · 숙달의 시작과 브랜드 스토리",
+    "beforeTitle": "FOBU KOREA / Our Brands / THE BRAND",
+    "before": [
+      "본사 및 여러 브랜드 소개 뒤 숙달이 등장",
+      "2014년 시작 및 성장 연혁의 근거가 지면에 제시되지 않음"
+    ],
+    "after": "숙달의 이름과 문래에서 시작한 스토리로 브랜드의 정체성을 설명합니다. 9테이블의 초기 매장 사례와 검증된 연혁이 브랜드 성장에 맥락을 더합니다.",
+    "headline": "From Nine Tables to the World",
+    "subhead": "SOOKDAL means an experienced master.",
+    "copy": "SOOKDAL began in Seoul with a simple ambition: to make every Korean BBQ meal worth remembering. From a small nine-table restaurant in Mullae, our approach to carefully selected meat, Korean flavors and warm hospitality has travelled to international markets.",
+    "composition": "고기 손질 장면과 브랜드 이름의 의미, 하단 연혁 4개 시점. 9테이블은 2018년 전문지의 회고 기록으로 활용.",
+    "highlights": [
+      "2016 · First company-operated restaurant",
+      "2017 · Franchise business begins",
+      "2019 · Overseas market experience documented",
+      "2022 · Further expansion in Jakarta"
+    ],
+    "images": [
+      [
+        "meat-craft",
+        "기존 브랜드 소개의 육류 이미지",
+        "브랜드의 정성·장인정신 이미지 후보"
+      ],
+      [
+        "heritage-table",
+        "과거 숙달 테이블 사진",
+        "브랜드 기록 / 초기 문래 사진 아님"
+      ],
+      [
+        "thailand-frontage",
+        "태국 매장 자료의 외관 이미지",
+        "과거 해외 진출 기록"
+      ]
+    ],
+    "needs": [
+      "최초 문래점 실제 사진 · 2014년 표기 근거",
+      "브랜드 전환 시점 및 최신 브랜드 히스토리 승인"
+    ],
+    "decision": "초기 소규모 매장에서 해외 진출로 성장한 흐름을 중심으로 확정.",
+    "layout": "story",
+    "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E09",
+      "E10",
+      "E12"
+    ],
+    "features": [
+      [
+        "2016",
+        "First restaurant",
+        "Seoul, Korea"
+      ],
+      [
+        "2017",
+        "Franchise launch",
+        "Korea"
+      ],
+      [
+        "2019",
+        "Overseas markets",
+        "Thailand & Japan"
+      ],
+      [
+        "2022",
+        "Further expansion",
+        "Jakarta"
+      ]
+    ],
+    "footnote": "Historical milestones based on company disclosure records and contemporary media reports.",
+    "ready": [
+      "브랜드 이름 의미, 2016년 직영점 개시, 2017년 가맹사업 개시 확인.",
+      "2018년 전문지의 문래 9테이블 회고와 2019·2022년 현지 기록 활용 가능."
+    ]
   },
   {
-    n:3, section:'brand', title:'The Art of Aging', korean:'육류의 품질과 숙성육의 맛', old:'원본 P.7(01) · P.9 THE MEAT', request:'외부 제안 · 대표 부위와 품질 차별성',
-    beforeTitle:'THE MASTER’S AGING / THE MEAT', before:['숙성 방식에 대한 추상적인 설명','원육과 구운 고기의 매력이 시각적으로 충분히 전달되지 않음'],
-    after:'고객이 볼 수 있는 육류의 품질, 부위별 매력, 풍미와 식감을 소개합니다.',
-    headline:'The Art of Aging', subhead:'Rich flavor. A memorable bite.', copy:'Our carefully selected cuts celebrate the character of premium Korean BBQ — rich flavor, appealing texture and the pleasure of sharing exceptional grilled meat.',
-    composition:'육류 대형 사진 1장과 대표 부위 3~4개를 구성. 승인된 영문 부위명과 식감 키워드로 표현.',
-    images:[['beef-cut-one','보유 소고기 원육 사진 A','부위명·현재 공급 규격 확인'],['beef-cut-two','보유 소고기 원육 사진 B','부위명·현재 공급 규격 확인'],['beef-cut-three','보유 소고기 원육 사진 C','부위명·현재 공급 규격 확인'],['beef-thin-slices','보유 얇은 소고기 사진','대표 부위 선정 후 명칭 확정']],
-    needs:['현행 대표 소고기 4종 명칭과 승인된 표시 기준','같은 조명과 접시에서 촬영한 생육 및 구운 고기 사진'],
-    decision:'숙달의 품질 표현을 풍미·식감·고객 가치 중심으로 확정. 공정 및 핵심 기술은 공개 대상에서 제외.', layout:'grid'
+    "n": 3,
+    "section": "brand",
+    "title": "The Art of Aging",
+    "korean": "육류의 품질과 숙성육의 맛",
+    "old": "원본 P.7(01) · P.9 THE MEAT",
+    "request": "외부 제안 · 대표 부위와 품질 차별성",
+    "beforeTitle": "THE MASTER’S AGING / THE MEAT",
+    "before": [
+      "숙성 방식에 대한 추상적인 설명",
+      "원육과 구운 고기의 매력이 시각적으로 충분히 전달되지 않음"
+    ],
+    "after": "소고기 중심 방향에 맞춰 메뉴북의 실제 사진과 명칭이 대응되는 대표 소고기 3종을 우선 제시합니다. 각 부위의 고객 체감 풍미와 식감을 설명합니다.",
+    "headline": "The Art of Aged Beef",
+    "subhead": "Discover a different character in every cut.",
+    "copy": "From the richness of aged ribeye to the satisfying bite of boneless short rib and the delicate slices of brisket, SOOKDAL celebrates flavor, tenderness and the pleasure of premium beef grilled at the table.",
+    "composition": "동일 계열의 촬영 사진 3종을 부위별 카드로 구성. 최종판에서 대표 구운 육류 사진 추가.",
+    "images": [
+      [
+        "beef-cut-three",
+        "숙성꽃등심 · Aged Beef Ribeye",
+        "기존 영문 메뉴북 사진·부위 대응 확인"
+      ],
+      [
+        "beef-cut-two",
+        "갈비살 · Boneless Beef Short Rib",
+        "기존 영문 메뉴북 사진·부위 대응 확인"
+      ],
+      [
+        "beef-thin-slices",
+        "차돌박이 · Thin-Sliced Beef Brisket",
+        "기존 영문 메뉴북 사진·부위 대응 확인"
+      ],
+      [
+        "beef-cut-one",
+        "보유 원육 사진",
+        "추가 부위 확인 후보"
+      ]
+    ],
+    "needs": [
+      "대표 구운 고기 3종의 통일된 실제 촬영",
+      "최종 판매명과 시장별 판매 범위 확인"
+    ],
+    "decision": "확인된 3종을 대표 부위로 우선 사용. 추가 부위는 촬영본과 영문명 확정 시 반영.",
+    "layout": "cuts",
+    "features": [
+      [
+        "Aged Beef Ribeye",
+        "A beautifully marbled cut with a rich, satisfying flavor.",
+        "beef-cut-three"
+      ],
+      [
+        "Boneless Beef Short Rib",
+        "A bold, beef-forward flavor with a satisfying bite.",
+        "beef-cut-two"
+      ],
+      [
+        "Thin-Sliced Beef Brisket",
+        "Delicate slices that bring variety to the grill.",
+        "beef-thin-slices"
+      ]
+    ],
+    "ready": [
+      "최신 메뉴·서비스 방향안과 영문 메뉴북의 3개 대표 부위 및 사진 매칭.",
+      "소고기 프리미엄 포지셔닝, 부위별 풍미 포인트를 영문 카피로 구성."
+    ]
   },
   {
-    n:4, section:'brand', title:'The SOOKDAL Table', korean:'대표 세트와 시그니처 메뉴', old:'원본 P.5 · P.9 · P.10 THE MEAL', request:'외부 제안 · 소스, 반찬, 실제 식탁의 조화',
-    beforeTitle:'THE MEAL / BRAND IMAGE', before:['식사 메뉴들이 작은 썸네일로 나열됨','숙달 대표 세트와 시그니처의 관계가 불명확'],
-    after:'대표 소고기와 식사 메뉴 후보를 개별 이미지로 보여줍니다. 신규 상차림은 아직 확정 전이므로 기존 사진을 구성 참고용으로 활용하고, 확정 후 실제 한 상을 촬영합니다.',
-    headline:'The SOOKDAL Table', subhead:'From the grill to the final dish', copy:'Discover premium Korean BBQ with carefully selected beef, Korean flavors and memorable dishes designed for sharing.',
-    composition:'현존하는 소고기·식사 사진으로 배치 검토. 향후 대표 세트 1장과 승인된 시그니처 메뉴 3~5종으로 교체.',
-    highlights:['Truffle Cream Risotto','Buldak Cream Risotto','Galbisal Pot Rice','Perilla Oil Grilled Kimchi','Grilled Cheese'],
-    images:[['beef-cut-one','보유 소고기 원육 사진','실제 상차림 촬영 전 우선 후보'],['cream-rice-dish','보유 크림 계열 식사 이미지','시그니처 메뉴와 실제 제품 일치 확인'],['meal-variety','기존 식사 메뉴 촬영 이미지','과거 메뉴 배열 참고'],['soup','보유 된장찌개 사진','승인된 식사 메뉴 예시 후보']],
-    needs:['반찬·소스·기물·고기 세트의 최종 구성 승인 후 대표 상차림 촬영','시그니처 메뉴 후보의 관능 평가 및 사진','메뉴 영문 표기와 국가별 공통 판매 범위 승인'],
-    decision:'상차림과 시그니처 후보 확정 일정 협의. 촬영 전 단계에서는 기존 개별 메뉴 이미지로 구성만 검토.', layout:'grid'
+    "n": 4,
+    "section": "brand",
+    "title": "The SOOKDAL Table",
+    "korean": "대표 세트와 시그니처 메뉴",
+    "old": "원본 P.5 · P.9 · P.10 THE MEAL",
+    "request": "외부 제안 · 소스, 반찬, 실제 식탁의 조화",
+    "beforeTitle": "THE MEAL / BRAND IMAGE",
+    "before": [
+      "식사 메뉴들이 작은 썸네일로 나열됨",
+      "숙달 대표 세트와 시그니처의 관계가 불명확"
+    ],
+    "after": "저녁에는 공유형 소고기 세트, 점심에는 솥밥·정식·냉면 등 완결형 식사를 보여주며 시그니처 메뉴로 숙달의 독자적인 매력을 더합니다.",
+    "headline": "A Table Worth Sharing",
+    "subhead": "Signature Korean flavors, from lunch to dinner.",
+    "copy": "At dinner, choose a beef platter to share over the grill. For lunch, discover satisfying Korean meals, from short rib pot rice to refreshing cold noodles. Signature sides and creamy rice dishes add a distinctive finish to the SOOKDAL experience.",
+    "composition": "상단 저녁 세트와 점심 한상 2영역. 하단 대표 디시 3장과 시그니처 5종의 이름. 기존 음식 사진 사용 후 신규 상차림 촬영본 교체.",
+    "highlights": [
+      "Truffle Cream Risotto",
+      "Buldak Cream Risotto · Spicy Cream Risotto",
+      "Galbisal Sotbap · Beef Short Rib Pot Rice",
+      "Mugeunji Gui · Aged Kimchi Grilled in Perilla Oil",
+      "Grilled Cheese"
+    ],
+    "images": [
+      [
+        "cream-rice-dish",
+        "크림 리조또 계열 사진",
+        "대표 시그니처 방향 · 최종 세부 변형 확인"
+      ],
+      [
+        "grilling-cheese",
+        "구워 먹는 치즈",
+        "영문 메뉴북 이미지"
+      ],
+      [
+        "cold-noodles",
+        "물냉면 · Mul Naengmyeon",
+        "영문 메뉴북 이미지"
+      ],
+      [
+        "spicy-noodles",
+        "비빔냉면 · Bibim Naengmyeon",
+        "영문 메뉴북 이미지"
+      ],
+      [
+        "meal-variety",
+        "식사 메뉴 촬영 이미지",
+        "기존 음식 비주얼 / 구성 참고"
+      ]
+    ],
+    "needs": [
+      "최종 대표 상차림 확정 후 세트 사진 촬영",
+      "트러플·불닭 리조또, 갈비살솥밥 및 들기름묵은지구이 실물 사진",
+      "글로벌 공통 판매 메뉴 최종 승인"
+    ],
+    "decision": "소고기 중심 저녁 세트와 점심 수요를 함께 소개하되 시그니처 메뉴는 승인된 범위에서 채택.",
+    "layout": "menu",
+    "features": [
+      [
+        "Dinner · Share the grill",
+        "Sookdal Signature for Two · Aged Beef Assortment for Two · Premium Beef for Two · Beef Family for Four"
+      ],
+      [
+        "Lunch · A satisfying meal",
+        "Bulgogi Set · Galbi Set · Galbisal Sotbap · Mul Naengmyeon"
+      ]
+    ],
+    "menuPhotos": [
+      [
+        "cream-rice-dish",
+        "Cream risotto"
+      ],
+      [
+        "grilling-cheese",
+        "Grilled cheese"
+      ],
+      [
+        "cold-noodles",
+        "Mul naengmyeon"
+      ]
+    ],
+    "footnote": "Illustrative menu selections. Final menu availability may vary by market.",
+    "ready": [
+      "최근 메뉴 기준안의 저녁 4개 세트와 점심 메뉴 예시, 시그니처 5종 영문명 확보.",
+      "영문 메뉴북에서 실제 음식 사진을 확인한 치즈·냉면과 기존 크림 리조또 이미지 활용."
+    ]
   },
   {
-    n:5, section:'brand', title:'Masterfully Grilled', korean:'고객이 경험하는 그릴링 서비스', old:'원본 P.7(02) · P.9 THE BBQ · P.15 교육 지원', request:'외부 제안 · 직원이 건네는 첫 점',
-    beforeTitle:'TABLE-SIDE GRILLING SERVICE / THE BBQ', before:['직원이 직접 고기를 굽는다는 설명 위주','고객이 경험하는 서비스 순서와 프리미엄 환대의 장면이 적음'],
-    after:'직원이 고기를 소개하고, 직접 굽고, 식사에 맞게 제공하는 경험을 사진으로 전달합니다.',
-    headline:'Masterfully Grilled, Thoughtfully Served', subhead:'Every table is an experience', copy:'At SOOKDAL, trained team members take care of the grill, help guests discover each cut and serve it at the table. Relax, share and enjoy Korean BBQ with confidence.',
-    composition:'소개 → 테이블 그릴링 → 고객에게 제공, 3컷 사진 배열. 서비스 설명 2~3문장.',
-    images:[['tableside-grill','현재 브로셔 P.7·P.9 그릴링 비주얼','기존 사용 비주얼 / 실제 직원 사진인지 확인'],['table-setting-archive','과거 4인 테이블 세팅 사진','서비스 장면 참고 / 신규 상차림 미확정']],
-    needs:['실제 직원의 메뉴 안내, 그릴링, 완성된 첫 점 제공 사진','최신 서비스 가이드에 맞는 복장·상차림 확인'],
-    decision:'공개 브로셔에서 보여줄 대표 서비스 장면 3개 선정.', layout:'hero'
+    "n": 5,
+    "section": "brand",
+    "title": "Masterfully Grilled",
+    "korean": "고객이 경험하는 그릴링 서비스",
+    "old": "원본 P.7(02) · P.9 THE BBQ · P.15 교육 지원",
+    "request": "외부 제안 · 직원이 건네는 첫 점",
+    "beforeTitle": "TABLE-SIDE GRILLING SERVICE / THE BBQ",
+    "before": [
+      "직원이 직접 고기를 굽는다는 설명 위주",
+      "고객이 경험하는 서비스 순서와 프리미엄 환대의 장면이 적음"
+    ],
+    "after": "메뉴를 설명하고 테이블에서 직접 구워 주는 서비스를 고객의 경험 순서로 전달합니다. 고기를 즐기는 시간을 편안하고 특별하게 만든다는 메시지를 강화합니다.",
+    "headline": "The First Bite, Made Memorable",
+    "subhead": "Expert grilling. Warm Korean hospitality.",
+    "copy": "Discover the cuts with your server, enjoy the aroma and warmth of the grill, and savor each bite with Korean accompaniments. Our table-side service brings guests together around the grill.",
+    "composition": "그릴링 장면을 크게 배치하고 보조 불꽃 이미지와 3단계 고객 여정을 연결. 향후 실제 직원과 고객의 제공 장면을 추가 촬영.",
+    "images": [
+      [
+        "tableside-grill",
+        "테이블에서 그릴링하는 장면",
+        "기존 브로셔의 핵심 서비스 이미지"
+      ],
+      [
+        "flame-grill",
+        "불꽃과 구이 이미지",
+        "기존 브랜드 브로셔에서 확보"
+      ],
+      [
+        "table-setting-archive",
+        "과거 테이블 세팅",
+        "신규 상차림 확정 전 참고"
+      ]
+    ],
+    "needs": [
+      "고기를 소개하는 실제 직원·완성된 첫 점을 제공받는 고객 장면",
+      "신규 유니폼·서비스 기준의 실제 촬영"
+    ],
+    "decision": "고객은 맛과 편안함을 느끼고 파트너는 숙달이 제공하는 서비스 차이를 이해하도록 구성.",
+    "layout": "service",
+    "features": [
+      [
+        "01",
+        "Discover",
+        "Explore the cuts and flavors."
+      ],
+      [
+        "02",
+        "Watch the grill",
+        "Enjoy the warmth of table-side grilling."
+      ],
+      [
+        "03",
+        "Share & savor",
+        "Enjoy the first bite together."
+      ]
+    ],
+    "ready": [
+      "기존 그릴링 서비스 비주얼과 최근 서비스 기준안의 고객 여정에서 공개 가능한 경험 단계 구성."
+    ]
   },
   {
-    n:6, section:'brand', title:'Global Presence', korean:'국제 진출과 프리미엄 공간', old:'원본 P.4 GLOBAL MAP · P.8 THE SPACE · P.13 GLOBAL OPERATIONS', request:'외부 제안 · 해외 매장 사례 및 기준일 명시',
-    beforeTitle:'Global Map / The Space', before:['FOBU 계열 브랜드 지도와 숙달 진출 정보 혼재','페이지별 국가 목록 및 운영 상태가 일치하지 않음','공간 이미지에 실제 매장명 또는 콘셉트 표시가 부족'],
-    after:'숙달 단독 지도와 검증된 매장 사례를 구성합니다. 과거 진출 사례는 연도와 함께 표시하고, 현재 운영점은 재확인합니다.',
-    headline:'Rooted in Korea. Shared Across Markets.', subhead:'A restaurant experience designed for local guests', copy:'SOOKDAL has introduced its Korean BBQ experience to international markets, combining a recognizable brand with spaces designed for sharing food and conversation.',
-    composition:'세계 지도 1개 + 실제 해외 매장 2~3컷. 과거 진출과 현재 운영을 서로 다른 범례로 표시.',
-    highlights:['Seoul · Origin','Bangkok · 2019 documented','Tokyo · 2019 / 2020 openings','Garden Grove · Media coverage','Jakarta · 2022 opening recorded'],
-    images:[['thailand-archive','태국 과거 매장 페이지 이미지','보유 자료 / 당시 디자인과 외관 참고'],['space-exterior','기존 P.8 외관 비주얼','렌더링 또는 실제 사진 여부 확인'],['space-interior','기존 P.8 내부 공간 비주얼','촬영 장소·실제 매장 여부 확인']],
-    needs:['기준일 기준 실제 운영 국가와 주소·매장 수','방콕, 도쿄, 미국 등 현재 매장별 내·외부 최신 사진','현재 운영 / 과거 진출 / 예정 각 항목의 확인 근거'],
-    decision:'실제 운영 매장을 중심으로 보여주고 과거 진출 시장은 연혁에서 소개할지 검토.', layout:'market', evidence:['E06','E09','E10','E11','E12','E13','E14']
+    "n": 6,
+    "section": "brand",
+    "title": "Global Presence",
+    "korean": "국제 진출과 프리미엄 공간",
+    "old": "원본 P.4 GLOBAL MAP · P.8 THE SPACE · P.13 GLOBAL OPERATIONS",
+    "request": "외부 제안 · 해외 매장 사례 및 기준일 명시",
+    "beforeTitle": "Global Map / The Space",
+    "before": [
+      "FOBU 계열 브랜드 지도와 숙달 진출 정보 혼재",
+      "페이지별 국가 목록 및 운영 상태가 일치하지 않음",
+      "공간 이미지에 실제 매장명 또는 콘셉트 표시가 부족"
+    ],
+    "after": "실제 해외 시장 진출 이력과 숙달의 공간 콘셉트를 함께 제시합니다. 알려진 시장의 기록에 날짜를 표시하여 해외 경험의 신뢰성을 높입니다.",
+    "headline": "A Korean Experience, Across Borders",
+    "subhead": "From Seoul to international dining destinations.",
+    "copy": "SOOKDAL has introduced its Korean BBQ experience in markets including Thailand, Japan, the United States and Indonesia. A warm palette of wood, stone and intimate lighting creates a welcoming setting for shared meals.",
+    "composition": "태국 매장 외관 기록과 기존 브랜드 공간 콘셉트 이미지 2장, 국가·도시·연도 4개 카드. 현재 영업점 현황 승인 후 지도 보완.",
+    "highlights": [
+      "Seoul · Origin",
+      "Bangkok · 2019 documented",
+      "Tokyo · 2019 / 2020 openings",
+      "Garden Grove · Media coverage",
+      "Jakarta · 2022 opening recorded"
+    ],
+    "images": [
+      [
+        "thailand-frontage",
+        "태국 매장 외관의 과거 기록",
+        "기존 태국 메뉴판 이미지의 사진 영역"
+      ],
+      [
+        "space-lounge",
+        "매장 라운지 디자인 이미지",
+        "기존 브로셔의 공간 콘셉트"
+      ],
+      [
+        "space-interior",
+        "브랜드 내부 공간 이미지",
+        "기존 브로셔 / 콘셉트 참고"
+      ],
+      [
+        "space-entry",
+        "입구 공간 이미지",
+        "기존 브로셔 / 콘셉트 참고"
+      ]
+    ],
+    "needs": [
+      "현재 영업점 위치·매장 수와 기준일",
+      "최신 해외 매장 내부·외부 실사 및 사진 사용 확인"
+    ],
+    "decision": "과거 사례와 브랜드 공간 분위기로 먼저 설득하고 실제 영업점 지도는 최신 운영 현황 확정 시 추가.",
+    "layout": "markets",
+    "evidence": [
+      "E06",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14"
+    ],
+    "features": [
+      [
+        "Thailand",
+        "Bangkok",
+        "2019 · local records"
+      ],
+      [
+        "Japan",
+        "Tokyo",
+        "2019–2020 · opening records"
+      ],
+      [
+        "United States",
+        "Garden Grove",
+        "2024 · Eater LA feature"
+      ],
+      [
+        "Indonesia",
+        "Jakarta",
+        "2022 · opening record"
+      ]
+    ],
+    "footnote": "Selected historical market examples. Current locations and availability are subject to confirmation.",
+    "ready": [
+      "태국·일본·미국·인도네시아의 과거 진출 및 현지 매체 기록 확인.",
+      "태국 외관 아카이브와 브랜드 공간 디자인 비주얼 확보."
+    ]
   },
   {
-    n:7, section:'business', title:'SOOKDAL in Numbers', korean:'브랜드 성장과 해외 매장 성과', old:'원본 P.12 THE NUMBERS', request:'외부 제안 Q01·Q02 · 숫자의 근거와 실제 성과',
-    beforeTitle:'THE NUMBERS', before:['브랜드 연혁과 방콕 KPI 4종을 한 화면에 제시','매출·방문객 집계 기간과 조사 방법, 좌석 수 등 설명 부족','과거 국내 및 해외 성장 수치의 범위 확인 필요'],
-    after:'2024~2025년 비교 가능한 해외 단일 매장의 12개월 실적 중 최고 연매출 사례를 익명으로 제시합니다. 연매출·월평균·최고 월매출 모두 2024년 동일 사례 기준입니다.',
-    headline:'A Track Record of Growth', subhead:'Selected high-performing overseas restaurant · 2024', copy:'In 2024, a selected SOOKDAL overseas restaurant recorded approximately US$2.42 million in annual reported sales, with average monthly sales of approximately US$201,000 and a peak month of US$229,000.',
-    metrics:[['$2.42M','Annual reported sales','2024 · 12 months'],['$201K','Average monthly sales','2024'],['$229K','Peak monthly sales','2024']],
-    metricNote:'회사 월별 매출 집계 12개월 합산, 2024년 Fed 연평균 환율(₩1,363.4381/USD) 적용·반올림. 우수 실적 선정 사례이며 손익·일반 매장 평균·예측 수익을 나타내지 않습니다. 최종 브로셔 전 세금 및 원천 집계 기준 재확인.',
-    composition:'매출 KPI 3개를 주 시각 요소로 배치. 출처 유형 및 기준 연도 각주 필수. 역사적 숫자는 P.2에서 소개.',
-    images:[['space-interior','기존 브랜드 공간 비주얼','일반 브랜드 참고 이미지 / 익명 실적 사례와 연결하지 않음']],
-    needs:['재무팀의 2024년 월별 합계 및 매출 정의 재확인','최종 외부 브로셔용 실적 표현 승인','객수·좌석·회전율·재방문율은 근거가 확보된 경우에만 추가'],
-    decision:'최고 우수 사례 3개 KPI를 핵심 수치로 채택할지 검토. 운영 국가와 가맹점 현황 수치는 별도 확인.', layout:'numbers', evidence:['E03','E05','E06','E07','E08','E15','E16','E18']
+    "n": 7,
+    "section": "business",
+    "title": "SOOKDAL in Numbers",
+    "korean": "브랜드 성장과 해외 매장 성과",
+    "old": "원본 P.12 THE NUMBERS",
+    "request": "외부 제안 Q01·Q02 · 숫자의 근거와 실제 성과",
+    "beforeTitle": "THE NUMBERS",
+    "before": [
+      "브랜드 연혁과 방콕 KPI 4종을 한 화면에 제시",
+      "매출·방문객 집계 기간과 조사 방법, 좌석 수 등 설명 부족",
+      "과거 국내 및 해외 성장 수치의 범위 확인 필요"
+    ],
+    "after": "왜 숙달인지에 대한 고객 관점의 차별점 3개와 검증된 우수 해외 매장 실적을 연결합니다. KPI를 가장 큰 시각 요소로 배치해 사업 관심으로 전환합니다.",
+    "headline": "Why SOOKDAL?",
+    "subhead": "A distinctive guest experience. A documented overseas sales case.",
+    "copy": "Premium beef, memorable Korean flavors and attentive table-side grilling create a restaurant experience with a distinctive identity. A selected high-performing overseas location illustrates the brand’s commercial experience.",
+    "metrics": [
+      [
+        "$2.42M",
+        "Annual reported sales",
+        "2024 · 12 months"
+      ],
+      [
+        "$201K",
+        "Average monthly sales",
+        "2024"
+      ],
+      [
+        "$229K",
+        "Peak monthly sales",
+        "2024"
+      ]
+    ],
+    "metricNote": "회사 월별 매출 집계 12개월 합산, 2024년 Fed 연평균 환율(₩1,363.4381/USD) 적용·반올림. 우수 실적 선정 사례이며 손익·일반 매장 평균·예측 수익을 나타내지 않습니다. 최종 브로셔 전 세금 및 원천 집계 기준 재확인.",
+    "composition": "연매출 $2.42M 대형 숫자와 월평균·최고 월매출, 아래쪽 고객 체감 가치 3개. 동일 기간의 회사 집계라는 영문 각주 필수.",
+    "images": [
+      [
+        "space-interior",
+        "브랜드 공간 비주얼",
+        "일반 브랜드 참고 / 익명 실적 사례와 연결하지 않음"
+      ]
+    ],
+    "needs": [
+      "재무 실적 정의와 최종 영문 각주 승인",
+      "실제 객수·좌석 회전율 등 근거가 확보되면 후속 투자 자료로 검토"
+    ],
+    "decision": "매력과 과거 우수 실적을 핵심 설득 요소로 채택.",
+    "layout": "sales",
+    "evidence": [
+      "E03",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E15",
+      "E16",
+      "E18"
+    ],
+    "features": [
+      [
+        "Premium beef",
+        "A focused grilling experience built around carefully selected cuts."
+      ],
+      [
+        "Signature flavors",
+        "Korean accompaniments and memorable signature dishes."
+      ],
+      [
+        "Table-side hospitality",
+        "Thoughtful service that makes the meal an occasion."
+      ]
+    ],
+    "footnote": "Selected overseas restaurant, calendar year 2024. Management-reported historical sales converted using the Fed 2024 annual average KRW/USD rate; rounded. Individual results vary. Sales do not represent profit or projected performance.",
+    "ready": [
+      "2024년 해외 우수 단일점 12개월 매출 합산과 연평균 환율 환산 확인.",
+      "고객이 체감할 육류·메뉴·그릴링 서비스 강점을 기존 브로셔 및 최신 메뉴 방향에 맞춰 연결."
+    ]
   },
   {
-    n:8, section:'business', title:'A Taste That Travels', korean:'한국의 맛과 시장별 현지화', old:'원본 P.10 · P.13 MADE BY KOREANS · P.15 SUPPLY SUPPORT', request:'외부 제안 Q03·Q04 · 공급과 현지 조달',
-    beforeTitle:'THE MEAL / THE STRENGTH / SUPPORT', before:['한국 소스와 현지 메뉴 조정에 대한 짧은 설명','파트너가 이해해야 하는 방식과 지역별 적용 범위가 분산'],
-    after:'본사 공급 프로그램 준비 방향을 소스·로스터·기물·유니폼 네 영역으로 보여줍니다. 현지 조달 식재료 및 공급 품목은 국가별 조건에 따라 협의합니다.',
-    headline:'A Taste That Travels', subhead:'Opening supply, tailored to each market', copy:'SOOKDAL is developing a market-specific opening supply program covering signature sauces, grilling equipment, tableware and branded uniforms. Product availability, approved local sourcing and delivery terms are agreed for each market.',
-    highlights:['Signature sauces · in development','Grilling equipment · selection and specifications','Tableware · range under review','Branded uniforms · range under review','Local sourcing · market-specific'],
-    composition:'네 공급 영역을 아이콘 또는 승인 제품 이미지로 배치. 현재 준비 단계 표시와 현지 조달 협의 문구를 함께 사용.',
-    images:[['wasabi','보유 곁들임 이미지','공개 메뉴 사진 후보'],['wrap-greens','보유 쌈채소 이미지','공개 메뉴 사진 후보'],['garlic','보유 곁들임 이미지','공개 메뉴 사진 후보'],['heritage-table','기존 해외 상차림 촬영물','현지화 참고 / 최신 구성 아님']],
-    needs:['소스·로스터·기물·유니폼 승인 품목 및 제품 사진','국가별 수출 가능 품목, 현지 조달 범위, 관련 인증·통관 확인','공급 가능 시점·발주·납기·재공급 체계 확인'],
-    decision:'본사 공급 지원을 어느 수준까지 표현할지 결정. 세부 제품·단가·기술 조건은 개별 미팅용으로 검토.', layout:'grid'
+    "n": 8,
+    "section": "business",
+    "title": "A Taste That Travels",
+    "korean": "한국의 맛과 시장별 현지화",
+    "old": "원본 P.10 · P.13 MADE BY KOREANS · P.15 SUPPLY SUPPORT",
+    "request": "외부 제안 Q03·Q04 · 공급과 현지 조달",
+    "beforeTitle": "THE MEAL / THE STRENGTH / SUPPORT",
+    "before": [
+      "한국 소스와 현지 메뉴 조정에 대한 짧은 설명",
+      "파트너가 이해해야 하는 방식과 지역별 적용 범위가 분산"
+    ],
+    "after": "공급을 한국 특유의 맛과 매장 정체성을 일관되게 구현하기 위한 파트너 협력으로 소개합니다. 한국에서 준비하는 개점 공급 프로그램과 현지 조달 협력을 명확히 표현합니다.",
+    "headline": "Korean Flavors, Market by Market",
+    "subhead": "A supply approach designed around the restaurant experience.",
+    "copy": "SOOKDAL is developing an opening supply program for signature Korean sauces, grills, tableware and branded uniforms. We work with partners to plan approved local sourcing for fresh ingredients, with product availability and delivery arrangements agreed for each market.",
+    "highlights": [
+      "Signature sauces · in development",
+      "Grilling equipment · selection and specifications",
+      "Tableware · range under review",
+      "Branded uniforms · range under review",
+      "Local sourcing · market-specific"
+    ],
+    "composition": "공급 4개 범주 + 현지 조달 영역 + 기존 브랜드 식사·그릴 이미지. 실제 승인 제품 촬영 후 대체 가능.",
+    "images": [
+      [
+        "cream-rice-dish",
+        "한국식 시그니처 메뉴 이미지",
+        "맛과 메뉴 방향 참고"
+      ],
+      [
+        "tableside-grill",
+        "테이블 그릴링 이미지",
+        "로스터 사용 경험 참고"
+      ],
+      [
+        "table-setting-archive",
+        "과거 기물 배치 이미지",
+        "신규 기물 미확정"
+      ],
+      [
+        "brand-logo",
+        "숙달 로고",
+        "브랜드 유니폼 적용 방향 참고"
+      ]
+    ],
+    "needs": [
+      "승인 품목과 실물 제품 사진, 공급 가능 일정, 국가별 인증·통관 확인",
+      "정식 공급 범위와 현지 조달 방식 확정"
+    ],
+    "decision": "공급 프로그램 준비 방향과 현지 조달 유연성을 소개. 상세 견적은 시장별 상담에서 제공.",
+    "layout": "supply",
+    "features": [
+      [
+        "Signature sauces",
+        "Distinctive Korean flavors for the menu."
+      ],
+      [
+        "Grilling equipment",
+        "Equipment planning for the table-side experience."
+      ],
+      [
+        "Tableware",
+        "A coordinated presentation for the dining table."
+      ],
+      [
+        "Branded uniforms",
+        "A recognizable team and hospitality identity."
+      ]
+    ],
+    "localSupply": [
+      "Local sourcing",
+      "Fresh meat, produce and other approved ingredients can be evaluated with local partners."
+    ],
+    "footnote": "Opening supply program in development. Availability and delivery terms depend on market approval.",
+    "ready": [
+      "소스 개발·로스터 견적·기물 비교·유니폼 검토 자료에서 개설 공급 4개 영역을 확인.",
+      "현지 육류·채소 조달은 시장별 승인 협의 방식으로 반영."
+    ]
   },
   {
-    n:9, section:'business', title:'Built for Consistency', korean:'교육·운영·품질 지원', old:'원본 P.7(03) · P.15 THE SUPPORT · P.16 THE MANUAL PACKAGE', request:'외부 제안 Q05·Q06 · 운영 안정성과 교육',
-    beforeTitle:'CHEF-LESS KITCHEN / MANUAL PACKAGE', before:['주방 간소화와 매뉴얼 제공을 포괄적으로 설명','홀과 주방의 교육, 운영 지원이 고객 경험과 연결되지 않음'],
-    after:'파트너의 오픈 준비부터 운영 안정화까지 지원할 다섯 단계를 제시합니다. 상세 일정·파견·지원 범위는 시장별로 합의합니다.',
-    headline:'Built for Consistency', subhead:'From market planning to opening and ongoing brand support', copy:'From site planning and menu guidance to team training, opening readiness and ongoing brand support, SOOKDAL works with partners to prepare for a consistent guest experience. The scope and schedule of support are agreed for each market.',
-    highlights:['01 · Site & restaurant planning','02 · Menu & approved sourcing guidance','03 · Pre-opening team training','04 · Launch & opening readiness','05 · Ongoing brand & quality guidance'],
-    composition:'5단계 지원 여정을 가로 또는 세로 흐름도로 배치. 교육·현장 오픈 사진은 확정 후 활용.',
-    images:[['tableside-grill','그릴링 서비스 이미지 후보','서비스 교육 장면의 방향 참고'],['space-interior','매장 공간 이미지 후보','운영 배치 설명의 보조 이미지']],
-    needs:['실제 교육·시연·개점 현장 사진과 공개 가능 범위','해외영업팀·외식사업팀의 단계별 역할과 현지 지원 가능 범위','교육 기간·파견 인력·오픈 지원·지속 품질 관리 체계에 대한 내부 합의'],
-    decision:'운영 효율을 정량으로 제시할 근거가 있는지 검토하고 교육·품질 지원 중심으로 구성.', layout:'support'
+    "n": 9,
+    "section": "business",
+    "title": "Built for Consistency",
+    "korean": "교육·운영·품질 지원",
+    "old": "원본 P.7(03) · P.15 THE SUPPORT · P.16 THE MANUAL PACKAGE",
+    "request": "외부 제안 Q05·Q06 · 운영 안정성과 교육",
+    "beforeTitle": "CHEF-LESS KITCHEN / MANUAL PACKAGE",
+    "before": [
+      "주방 간소화와 매뉴얼 제공을 포괄적으로 설명",
+      "홀과 주방의 교육, 운영 지원이 고객 경험과 연결되지 않음"
+    ],
+    "after": "기존 운영 매뉴얼과 신규 매장 개점 체크리스트를 토대로 파트너가 받을 수 있는 지원의 전체 흐름을 표현합니다. 준비·훈련·현장 실행에서 운영 안정화로 이어집니다.",
+    "headline": "Build with Confidence",
+    "subhead": "A structured approach from planning to opening.",
+    "copy": "SOOKDAL works with partners to develop a restaurant plan, prepare the menu and supply program, train the team and get ready for launch. Ongoing brand and quality guidance supports a consistent guest experience.",
+    "highlights": [
+      "01 · Site & restaurant planning",
+      "02 · Menu & approved sourcing guidance",
+      "03 · Pre-opening team training",
+      "04 · Launch & opening readiness",
+      "05 · Ongoing brand & quality guidance"
+    ],
+    "composition": "5단계 지원 흐름과 그릴링·공간 이미지. 현지 매장 오픈 전 준비가 과정을 갖춘 협력이라는 인상 제공.",
+    "images": [
+      [
+        "tableside-grill",
+        "그릴링 이미지",
+        "교육·서비스의 내용 방향"
+      ],
+      [
+        "space-entry",
+        "기존 브랜드 입구 공간",
+        "매장 계획·디자인 참고"
+      ],
+      [
+        "space-lounge",
+        "매장 라운지 공간 콘셉트",
+        "고객 경험 방향"
+      ]
+    ],
+    "needs": [
+      "시장별 교육·파견·지원 범위와 책임 확정",
+      "실제 해외 신규 교육 및 개점 장면 사진"
+    ],
+    "decision": "파트너가 체계적으로 개점할 수 있다는 인상을 전달하고 실제 지원 일정은 개별 협의.",
+    "layout": "journey",
+    "features": [
+      [
+        "01",
+        "Plan the restaurant",
+        "Site, layout and brand concept."
+      ],
+      [
+        "02",
+        "Prepare the menu",
+        "Menu guidance and approved sourcing."
+      ],
+      [
+        "03",
+        "Train the team",
+        "Kitchen, table-side grilling and service."
+      ],
+      [
+        "04",
+        "Prepare for launch",
+        "Opening readiness and on-site coordination."
+      ],
+      [
+        "05",
+        "Support ongoing operations",
+        "Brand and quality review."
+      ]
+    ],
+    "footnote": "Support scope, timing and delivery arrangements are agreed with each partner.",
+    "ready": [
+      "신규 매장 개점 체크리스트와 서비스 기준안의 계획·메뉴·교육·개점·운영 지원 흐름 확인.",
+      "운영 매뉴얼 기반으로 홀과 주방 교육 영역, 개점 준비 및 품질 리뷰를 공개 수준에서 반영."
+    ]
   },
   {
-    n:10, section:'business', title:'Store Formats & Investment Planning', korean:'매장 규모별 개설·투자 검토', old:'원본 P.14 · P.17 일부 / 신규 투자 페이지', request:'외부 제안 Q07·Q08 · 투자 규모와 수익 구조',
-    beforeTitle:'Store Opening / Master License Business Model', before:['별도 표준 매장 투자 및 운영 지표 페이지 없음','계약과 지원 단계는 제시되나 매장 규모·투자비·손익의 판단 근거 부족'],
-    after:'30평형과 100평형을 면적·좌석·테이블의 검토 모델로 제시합니다. 100평형은 기존 개점 준비 기준을 활용하고 30평형은 면적 비례 가정으로 설정했습니다. 현지 개설비와 본사 공급 견적은 별도 산출합니다.',
-    headline:'Store Formats & Investment Planning', subhead:'Two illustrative formats for market-specific planning', copy:'Explore compact and flagship restaurant concepts. SOOKDAL works with partners to assess the site, seating, opening supply requirements and commercial plan. Investment estimates are developed for the selected market and location.',
-    metrics:[['~100 m²','Compact · 30 pyeong','40 seats · 10 tables'],['~330 m²','Flagship · 100 pyeong','130 seats · 29 tables']],
-    metricNote:'면적·좌석·테이블은 기획 검토용 예시이며 현장 조건에 따라 변경됩니다. 100평형 참고 모델의 테이블 구성은 4인 22개·6인 7개, 30평형은 4인 10개 가정입니다. 개설비 및 손익은 현지 실측·견적 후 산출.',
-    composition:'두 가지 매장 모델을 비교 카드로 배치. 본사 공급 범위와 현지 공사·설비·인허가·임차·운영자금 등 투자 검토 항목을 간략하게 표시.',
-    highlights:['Opening supply package','Local fit-out & kitchen equipment','Freight, duties & installation','Working capital · market-specific'],
-    images:[['space-exterior','기존 매장 외관 비주얼','매장 모델 참고 / 실사 여부 확인'],['space-interior','기존 실내 공간 비주얼','좌석·매장 규모와 연결 시 확인']],
-    needs:['30평형·100평형의 실측 평면·동선·좌석 검토','본사 수출 품목 및 수량, 견적, 인코텀즈·운임·관세·현지 설치비','현지 공사·임대·인허가·인력·식재료·운영자금 및 재무 손익 모델'],
-    decision:'두 가지 면적 모델을 개설 상담의 출발점으로 활용할지 검토. 금액 및 수익 전망은 시장별 산출 후 승인.', layout:'investment'
+    "n": 10,
+    "section": "business",
+    "title": "Store Formats & Investment Planning",
+    "korean": "매장 규모별 개설·투자 검토",
+    "old": "원본 P.14 · P.17 일부 / 신규 투자 페이지",
+    "request": "외부 제안 Q07·Q08 · 투자 규모와 수익 구조",
+    "beforeTitle": "Store Opening / Master License Business Model",
+    "before": [
+      "별도 표준 매장 투자 및 운영 지표 페이지 없음",
+      "계약과 지원 단계는 제시되나 매장 규모·투자비·손익의 판단 근거 부족"
+    ],
+    "after": "두 규모의 매장 모델을 공간·좌석·테이블 구성으로 시각적으로 비교합니다. 출점에 필요한 검토 요소를 함께 제공해 파트너가 자신의 시장과 입지를 상상할 수 있도록 합니다.",
+    "headline": "Find the Right Format for Your Market",
+    "subhead": "A compact concept or a flagship dining destination.",
+    "copy": "Whether you are exploring a more intimate urban location or a larger destination restaurant, SOOKDAL can help review the site, seating, opening supplies and market-specific investment requirements.",
+    "metrics": [
+      [
+        "~100 m²",
+        "Compact · 30 pyeong",
+        "40 seats · 10 tables"
+      ],
+      [
+        "~330 m²",
+        "Flagship · 100 pyeong",
+        "130 seats · 29 tables"
+      ]
+    ],
+    "metricNote": "면적·좌석·테이블은 기획 검토용 예시이며 현장 조건에 따라 변경됩니다. 100평형 참고 모델의 테이블 구성은 4인 22개·6인 7개, 30평형은 4인 10개 가정입니다. 개설비 및 손익은 현지 실측·견적 후 산출.",
+    "composition": "매장 모델 비교 카드 2개와 실제 브랜드 공간 디자인 비주얼. 개설 비용은 사전 시장별 검토 항목으로 안내.",
+    "highlights": [
+      "Site & fit-out",
+      "Kitchen & grilling equipment",
+      "Opening supply & logistics",
+      "Working capital"
+    ],
+    "images": [
+      [
+        "space-lounge",
+        "기존 라운지 디자인",
+        "브랜드 공간 디자인 참고 / 개별 모델 사진 아님"
+      ],
+      [
+        "space-interior",
+        "기존 내부 공간 콘셉트",
+        "좌석 배치와 공간 참고"
+      ],
+      [
+        "space-exterior",
+        "기존 외관 콘셉트",
+        "브랜드 디자인 참고"
+      ]
+    ],
+    "needs": [
+      "실제 부지 평면·현지 법규·전기·환기 검토",
+      "국가별 현지 공사·설비·임차·운영비와 최종 공급 견적"
+    ],
+    "decision": "100평형을 주력 검토 규모, 30평형을 소형 대안으로 표현. 금액·손익은 실제 시장 조건 검토 후 안내.",
+    "layout": "formats",
+    "features": [
+      [
+        "Compact",
+        "~100 m²",
+        "40 seats · 10 tables",
+        "An intimate, flexible format for site review."
+      ],
+      [
+        "Flagship",
+        "~330 m²",
+        "130 seats · 29 tables",
+        "A larger format for group dining and destination locations."
+      ]
+    ],
+    "footnote": "Illustrative planning models only. Final layout, seating and commercial requirements depend on the specific site and market.",
+    "ready": [
+      "기존 수출 화물의 130석·29테이블 기준 확보. 30평형 40석·10테이블은 검토 모델.",
+      "로스터·기물 등의 부분 구매원가 산식과 공급 범위를 내부에서 비교 가능."
+    ]
   },
   {
-    n:11, section:'business', title:'Partner with SOOKDAL', korean:'MF 파트너십과 문의', old:'원본 P.14 · P.15 · P.17 MASTER LICENSE BUSINESS MODEL', request:'외부 제안 Q09·Q10 · 본사 지원과 개발 기회',
-    beforeTitle:'THE FLOW / THE SUPPORT / MASTER LICENSE BUSINESS MODEL', before:['개점 과정, 지원 및 계약 구조가 3개 페이지에 흩어져 있음','본사와 파트너의 역할, 공식 문의 경로가 약하게 표현됨'],
-    after:'본사 지원과 파트너의 시장 개발 기회를 간결하게 소개하고 후속 사업 미팅으로 연결합니다.',
-    headline:'Partner with SOOKDAL', subhead:'Bring a premium Korean BBQ experience to your market', copy:'Let’s explore your market. Tell us your preferred city, proposed site, restaurant size and operating experience, and we will discuss master franchise opportunities and market development.',
-    composition:'브랜드 이미지 + 문의 시 제공할 도시·입지·매장 규모·운영 경험 + 공식 사이트 링크. 상업 및 계약 조건은 개별 협의.',
-    cta:['Visit SOOKDAL','https://www.sookdal.com'],
-    images:[['space-exterior','기존 외관 비주얼 후보','문의 페이지의 브랜드 이미지'],['brand-logo','기존 숙달 로고','최신 로고 확인']],
-    needs:['해외영업팀의 공식 MF 문의 채널 확인','상담 시 필요할 파트너 사업 정보 항목','시장별 지원 및 사업 검토 자료의 공유 범위 승인'],
-    decision:'문의 경로와 후속 상담 진행 방식 결정. 계약 조건은 개별 협의로 진행.', layout:'partner'
+    "n": 11,
+    "section": "business",
+    "title": "Partner with SOOKDAL",
+    "korean": "MF 파트너십과 문의",
+    "old": "원본 P.14 · P.15 · P.17 MASTER LICENSE BUSINESS MODEL",
+    "request": "외부 제안 Q09·Q10 · 본사 지원과 개발 기회",
+    "beforeTitle": "THE FLOW / THE SUPPORT / MASTER LICENSE BUSINESS MODEL",
+    "before": [
+      "개점 과정, 지원 및 계약 구조가 3개 페이지에 흩어져 있음",
+      "본사와 파트너의 역할, 공식 문의 경로가 약하게 표현됨"
+    ],
+    "after": "해외 파트너가 어떤 브랜드와 사업 기회를 논의할 수 있는지 정리하고, 다음 미팅에서 도시·입지·운영 역량을 공유하도록 명확히 안내합니다.",
+    "headline": "Bring SOOKDAL to Your Market",
+    "subhead": "Let’s explore what's possible, together.",
+    "copy": "If you share our passion for memorable Korean dining, we would love to hear about your market. Tell us about your proposed city, site, restaurant format and operating experience, and let’s explore a master franchise opportunity with SOOKDAL.",
+    "composition": "숙달 외관 콘셉트 + 파트너 상담 3단계 + 공식 사이트 링크. 브랜드 경험을 현지에 함께 선보이자는 메시지로 마무리.",
+    "cta": [
+      "Visit SOOKDAL",
+      "https://www.sookdal.com"
+    ],
+    "images": [
+      [
+        "space-exterior",
+        "기존 브랜드 외관 콘셉트",
+        "파트너십 페이지 비주얼"
+      ],
+      [
+        "brand-logo",
+        "숙달 로고",
+        "브랜드 공식 표기 후보"
+      ]
+    ],
+    "needs": [
+      "해외 MF 전용 이메일·전화·담당 문의 링크 승인",
+      "개별 시장별 파트너 상담 흐름과 공개 안내 문구 승인"
+    ],
+    "decision": "공식 웹사이트를 연결하고 해외 MF 전용 문의처 확정 시 즉시 교체.",
+    "layout": "contact",
+    "features": [
+      [
+        "01",
+        "Introduce your market",
+        "City, neighborhood and proposed site."
+      ],
+      [
+        "02",
+        "Tell us about your team",
+        "Restaurant and operating experience."
+      ],
+      [
+        "03",
+        "Explore the opportunity",
+        "Discuss the restaurant format and next steps."
+      ]
+    ],
+    "ready": [
+      "기존 사업 소개에서 후속 협력 방향, 공식 웹사이트 확인. 상담 시 받을 정보 항목 제안."
+    ]
   }
 ];
 
@@ -145,9 +836,30 @@ window.REVIEW_EVIDENCE = [
 
 
 window.REVIEW_ASSET_ORIGINS = {
-  'beef-cut-one':'DSC08080.JPG', 'beef-cut-two':'DSC08075.JPG', 'beef-cut-three':'DSC08106.JPG', 'beef-thin-slices':'DSC08119.JPG',
-  'brand-logo':'숙달돼지 로고-02.jpg', 'cover-table':'SOOKDAL 2027 · P.5 / P.11', 'cream-rice-dish':'DSC08115.JPG',
-  'garlic':'기본 마늘.JPG', 'heritage-table':'DSC01621.JPG', 'meal-variety':'DSC01104.JPG', 'soup':'해물 된장찌개.JPG',
-  'space-exterior':'SOOKDAL 2027 · P.8', 'space-interior':'SOOKDAL 2027 · P.8', 'table-setting-archive':'4인테이블 셋팅.jpg',
-  'tableside-grill':'SOOKDAL 2027 · P.7 / P.9', 'thailand-archive':'태국 매장 페이지.png', 'wasabi':'기본 와사비.JPG', 'wrap-greens':'기본 쌈.JPG'
+  "beef-cut-one": "DSC08080.JPG",
+  "beef-cut-two": "DSC08075.JPG",
+  "beef-cut-three": "DSC08106.JPG",
+  "beef-thin-slices": "DSC08119.JPG",
+  "brand-logo": "숙달돼지 로고-02.jpg",
+  "cover-table": "SOOKDAL 2027 · P.5 / P.11",
+  "cream-rice-dish": "DSC08115.JPG",
+  "garlic": "기본 마늘.JPG",
+  "heritage-table": "DSC01621.JPG",
+  "meal-variety": "DSC01104.JPG",
+  "soup": "해물 된장찌개.JPG",
+  "space-exterior": "SOOKDAL 2027 · P.8",
+  "space-interior": "SOOKDAL 2027 · P.8",
+  "table-setting-archive": "4인테이블 셋팅.jpg",
+  "tableside-grill": "SOOKDAL 2027 · P.7 / P.9",
+  "thailand-archive": "태국 매장 페이지.png",
+  "wasabi": "기본 와사비.JPG",
+  "wrap-greens": "기본 쌈.JPG",
+  "meat-craft": "기존 2026 브랜드 브로셔 · P.6",
+  "flame-grill": "기존 2026 브랜드 브로셔 · P.12",
+  "space-lounge": "기존 2026 브랜드 브로셔 · P.11",
+  "space-entry": "기존 2026 브랜드 브로셔 · P.11",
+  "grilling-cheese": "기존 영문 메뉴북 · 음식 사진",
+  "cold-noodles": "기존 영문 메뉴북 · 음식 사진",
+  "spicy-noodles": "기존 영문 메뉴북 · 음식 사진",
+  "thailand-frontage": "태국 매장 페이지.png · 외관 영역"
 };
