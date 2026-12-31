@@ -23,7 +23,7 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visibl
 .review-toolbar { position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:#fbfaf7f5;backdrop-filter:blur(10px) }
 .toolbar-inner { display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px }
 .toolbar-title { color:#534d44;font-size:13px;font-weight:600 }
-.toolbar-actions { display:flex;align-items:center;gap:7px }
+.toolbar-actions { display:flex;align-items:center;gap:7px;flex-wrap:wrap }
 .action-button { border:1px solid #cfc8ba;background:transparent;color:#45413a;padding:7px 12px;border-radius:2px;font-size:12px;font-weight:600;white-space:nowrap }
 .action-button.primary { background:#2c2c27;color:#fff;border-color:#2c2c27 }
 .action-button:hover { opacity:.85 }
@@ -46,6 +46,27 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visibl
 .review-change p { font-size:14px;line-height:1.8;margin:0;color:#59554e;letter-spacing:-.01em }
 .review-change>div+div p { color:#282724 }
 .spread-wrap { margin:0 }
+.korean-copy { background:#f1eee6;padding:23px 30px 25px;border-bottom:1px solid var(--line);color:var(--ink) }
+.ko-label { font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--accent);margin-bottom:9px }
+.korean-copy h3 { margin:0 0 5px;font-size:21px;line-height:1.4;letter-spacing:-.035em }
+.ko-subhead { font-size:14px;font-weight:600;margin:0 0 8px;color:#635441 }
+.ko-body { font-size:14px;line-height:1.85;margin:0;max-width:940px }
+.ko-small-label { font-size:12px;font-weight:600;color:#655b4c;margin:15px 0 6px }
+.ko-items { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 24px;margin:16px 0 0 }
+.ko-items>div { min-width:0;padding:8px 0 0;border-top:1px solid #d9d1c3 }
+.ko-items dt { font-size:13px;font-weight:700;color:#4c4338;margin:0 0 3px }
+.ko-items dd { font-size:13px;line-height:1.65;color:#554f46;margin:0 }
+.ko-metrics { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:7px 0 0 }
+.ko-metrics>div { min-width:0;padding:11px 0;border-top:1px solid #c9bda8 }
+.ko-metrics strong { display:block;color:#705431;font:500 28px/1.1 var(--serif) }
+.ko-metrics b,.ko-metrics span { display:block;font-size:12px;line-height:1.5;margin-top:4px }
+.ko-metrics span { color:#69645b;font-size:11px }
+.ko-extra { border-top:1px solid #d9d1c3;margin-top:13px;padding-top:10px;font-size:13px }
+.ko-extra b { color:#4c4338 }
+.ko-extra p { margin:3px 0 0;color:#554f46;line-height:1.65 }
+.ko-caption { color:#746e63;font-size:11px;margin:12px 0 0 }
+.ko-footnote { font-size:11px;line-height:1.65;color:#696459;margin:14px 0 0;border-top:1px solid #d9d1c3;padding-top:8px }
+.hide-korean .korean-copy { display:none }
 .page-feedback { margin:13px 0 0;color:#68645c;font-size:12px }
 .page-feedback summary { display:inline-block;list-style:none;border-bottom:1px solid #c4bcac;padding:3px 0 }
 .page-feedback summary::after { content:' +';color:#867354;padding-left:4px }
@@ -157,6 +178,13 @@ td a { display:block;text-decoration:underline;text-underline-offset:3px;overflo
   .review-change { grid-template-columns:1fr;gap:10px;margin:12px 0 15px }
   .review-change>div+div { border-left:0;border-top:1px solid var(--line);padding:10px 0 0 }
   .review-change p { font-size:13px }
+  .korean-copy { padding:17px 16px 20px }
+  .korean-copy h3 { font-size:19px }
+  .ko-body { font-size:13px }
+  .ko-items { grid-template-columns:1fr;gap:7px }
+  .ko-metrics { grid-template-columns:1fr;gap:5px }
+  .ko-metrics>div { padding:8px 0 }
+  .ko-metrics strong { font-size:25px }
   .brochure-sheet { padding:18px }
   .sheet-header { margin-bottom:17px;padding-bottom:9px }
   .sheet-title h4 { font-size:29px }
@@ -199,7 +227,8 @@ td a { display:block;text-decoration:underline;text-underline-offset:3px;overflo
   body { background:white }
   .review-header,.review-toolbar,.page-index,.page-feedback,.closing-note,.review-footer,.toast { display:none!important }
   .review-shell { width:100% }
-  .review-page { break-inside:avoid;padding:10px 0;border:0 }
+  .review-page { break-inside:auto;padding:10px 0;border:0 }
+  .brochure-sheet,.korean-copy { break-inside:avoid }
   .brochure-sheet { print-color-adjust:exact;-webkit-print-color-adjust:exact;min-height:0 }
   .brochure-mode .review-page { break-after:page }
   .brochure-mode .review-page:last-child { break-after:auto }
