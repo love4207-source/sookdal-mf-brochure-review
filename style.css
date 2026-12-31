@@ -14,12 +14,12 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visibl
 .skip { position:absolute;left:12px;top:-100px;padding:8px;background:white;z-index:20 }
 .skip:focus { top:8px }
 .review-shell { width:min(100% - 64px, 1040px);margin:0 auto }
-.review-header { padding:38px 0 39px;background:#f0ece3 }
-.masthead { display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:17px;border-bottom:1px solid #d2cabb;color:#6d665b;font-size:12px }
+.review-header { padding:25px 0 25px;background:#f0ece3 }
+.masthead { display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:12px;border-bottom:1px solid #d2cabb;color:#6d665b;font-size:12px }
 .masthead-brand { font:600 23px/1 var(--serif);letter-spacing:.2em;color:#292724 }
-.review-header h1 { font-size:clamp(33px,5vw,52px);font-weight:700;letter-spacing:-.065em;line-height:1.26;margin:39px 0 18px }
-.intro-lead { margin:0;max-width:760px;font-size:clamp(17px,2vw,21px);font-weight:600;line-height:1.6;letter-spacing:-.025em }
-.intro-text { max-width:850px;margin:17px 0 0;color:var(--muted);font-size:14px;line-height:1.85 }
+.review-header h1 { font-size:clamp(25px,3.6vw,37px);font-weight:700;letter-spacing:-.045em;line-height:1.35;margin:22px 0 8px }
+.intro-lead { margin:0;max-width:760px;font-size:16px;font-weight:600;line-height:1.6;letter-spacing:.01em }
+.intro-text { max-width:850px;margin:7px 0 0;color:var(--muted);font-size:13px;line-height:1.7 }
 .review-toolbar { position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:#fbfaf7f5;backdrop-filter:blur(10px) }
 .toolbar-inner { display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px }
 .toolbar-title { color:#534d44;font-size:13px;font-weight:600 }
@@ -27,7 +27,7 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visibl
 .action-button { border:1px solid #cfc8ba;background:transparent;color:#45413a;padding:7px 12px;border-radius:2px;font-size:12px;font-weight:600;white-space:nowrap }
 .action-button.primary { background:#2c2c27;color:#fff;border-color:#2c2c27 }
 .action-button:hover { opacity:.85 }
-.page-index { display:flex;align-items:flex-start;gap:23px;padding:25px 0;border-bottom:1px solid var(--line);font-size:13px }
+.page-index { display:flex;align-items:flex-start;gap:23px;padding:18px 0;border-bottom:1px solid var(--line);font-size:13px }
 .page-index>span { font-weight:700;color:var(--muted);padding-top:3px }
 #pageNav { display:flex;flex-wrap:wrap;gap:7px 21px;flex:1 }
 #pageNav a { padding:1px 0;white-space:nowrap;color:#4d4b42 }
@@ -38,10 +38,10 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visibl
 .page-intro h2 { font-size:23px;line-height:1.4;letter-spacing:-.035em;margin:0;font-weight:700 }
 .page-intro h2 span { font:500 22px/1 var(--serif);color:var(--accent);padding-right:7px }
 .original-ref { font-size:11px;color:var(--muted);text-align:right }
-.review-change { display:grid;grid-template-columns:1fr 1.5fr;gap:27px;margin:18px 0 22px }
+.review-change { display:grid;grid-template-columns:1fr 1.5fr;gap:27px;margin:13px 0 18px }
 .review-change>div { min-width:0 }
 .review-change>div+div { border-left:1px solid var(--line);padding-left:24px }
-.review-change h3 { font-size:12px;color:#898277;margin:0 0 5px;font-weight:600 }
+.review-change h3 { font-size:11px;color:#898277;margin:0 0 5px;font-weight:700;letter-spacing:.08em }
 .review-change>div+div h3 { color:#775d3e }
 .review-change p { font-size:14px;line-height:1.8;margin:0;color:#59554e;letter-spacing:-.01em }
 .review-change>div+div p { color:#282724 }
@@ -137,12 +137,12 @@ td a { display:block;text-decoration:underline;text-underline-offset:3px;overflo
 }
 @media(max-width:580px) {
   .review-shell { width:calc(100% - 28px) }
-  .review-header { padding:23px 0 26px }
+  .review-header { padding:18px 0 19px }
   .masthead { font-size:10px;gap:7px;padding-bottom:12px }
   .masthead-brand { font-size:18px;letter-spacing:.13em }
-  .review-header h1 { margin:26px 0 12px;font-size:33px }
-  .intro-lead { font-size:17px }
-  .intro-text { font-size:13px;margin:12px 0 0 }
+  .review-header h1 { margin:19px 0 7px;font-size:25px }
+  .intro-lead { font-size:14px }
+  .intro-text { font-size:12px;margin:6px 0 0 }
   .toolbar-inner { gap:4px;min-height:48px;flex-wrap:wrap;padding:6px 0 }
   .toolbar-title { font-size:11px }
   .toolbar-actions { gap:4px }

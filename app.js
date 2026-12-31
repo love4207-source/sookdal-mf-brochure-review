@@ -55,7 +55,7 @@
         body=`<div class="sheet-split journey-split">${title}${sheetImage('space-entry','Brand restaurant planning concept','Brand design concept')}</div>${steps(p.features,'journey-steps')}`;
         break;
       case 'formats':
-        body=`${title}<div class="format-visual">${sheetImage('space-lounge','SOOKDAL design concept','Brand design concept')}</div><div class="format-grid">${p.features.map((f,i)=>`<div class="format-card"><h5>${esc(f[0])}</h5><div class="format-area">${esc(f[1])}</div><div class="format-scale"><i style="width:${i===0?'31':'100'}%"></i></div><b>${esc(f[2])}</b><p>${esc(f[3])}</p></div>`).join('')}</div><div class="format-scope"><b>Investment planning</b><div>${p.highlights.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`;
+        body=`${title}<div class="format-visual">${sheetImage('space-lounge','SOOKDAL design concept','Brand design concept')}</div><div class="format-grid">${p.features.map(f=>`<div class="format-card"><h5>${esc(f[0])}</h5><div class="format-area">${esc(f[1])}</div><b>${esc(f[2])}</b><p>${esc(f[3])}</p></div>`).join('')}</div><div class="format-scope"><b>Investment planning</b><div>${p.highlights.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`;
         break;
       case 'contact':
         body=`<div class="sheet-split contact-split">${title}${sheetImage('space-exterior','SOOKDAL exterior design concept','Brand design concept')}</div>${steps(p.features,'contact-steps')}<a class="sheet-cta" href="${esc(p.cta[1])}" target="_blank" rel="noopener noreferrer">${esc(p.cta[0])} ↗</a>`;
@@ -68,9 +68,9 @@
     const num = pad(p.n);
     return `<article class="review-page" id="p${num}">
       <header class="page-intro"><h2><span>${num}</span> ${esc(p.nav)}</h2><span class="original-ref">${esc(p.old)}</span></header>
-      <div class="review-change"><div><h3>기존 구성</h3><p>${esc(p.reviewBefore)}</p></div><div><h3>이렇게 개편하겠습니다</h3><p>${esc(p.reviewAfter)}</p></div></div>
+      <div class="review-change"><div><h3>AS IS</h3><p>${esc(p.reviewBefore)}</p></div><div><h3>TO BE</h3><p>${esc(p.reviewAfter)}</p></div></div>
       <div class="spread-wrap">${brochurePreview(p)}</div>
-      <details class="page-feedback"><summary>페이지 의견 남기기</summary><textarea class="note-input" data-page="${num}" rows="3" aria-label="${num}페이지 의견" placeholder="문구나 구성에 대한 의견 (현재 브라우저에 저장)"></textarea></details>
+      <details class="page-feedback"><summary>검토 의견</summary><textarea class="note-input" data-page="${num}" rows="3" aria-label="${num}페이지 의견" placeholder="검토 의견 (현재 브라우저에 저장)"></textarea></details>
     </article>`;
   }
   document.getElementById('pageNav').innerHTML=pages.map(p=>`<a href="#p${pad(p.n)}"><span>${pad(p.n)}</span> ${esc(p.nav)}</a>`).join('');
@@ -80,7 +80,7 @@
   inputs.forEach(el=>{el.value=read('note-'+el.dataset.page);el.addEventListener('input',()=>persist('note-'+el.dataset.page,el.value));});
   function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>{el.hidden=true;},2400);}
   async function copyNotes(){
-    const lines=['숙달 해외 MF 브로셔 개편 방향 | 페이지별 검토 의견'];
+    const lines=['숙달 해외 MF 브로셔 변경안 | 검토 의견'];
     pages.forEach(p=>{const k=pad(p.n);const status=read('status-'+k);const note=inputs.find(x=>x.dataset.page===k).value.trim();if(status||note)lines.push(`${k}. ${p.nav}${status?' — '+status:''}${note?'\n   '+note:''}`);});
     if(lines.length===1){toast('작성한 의견이 없습니다.');return;}
     try{await navigator.clipboard.writeText(lines.join('\n'));}catch(_){const t=document.createElement('textarea');t.value=lines.join('\n');document.body.appendChild(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok){toast('클립보드에 복사할 수 없습니다. 브라우저 권한을 확인해 주세요.');return;}}
@@ -92,7 +92,7 @@
   function setView(showing, scroll) {
     document.body.classList.toggle('brochure-mode',showing);
     previewButton.setAttribute('aria-pressed', String(showing));
-    previewButton.textContent = showing ? '개편안 보기' : '브로셔만 보기';
+    previewButton.textContent = showing ? '변경안 보기' : '브로셔만 보기';
     if(scroll)document.getElementById('pages').scrollIntoView({block:'start'});
   }
   setView(new URLSearchParams(window.location.search).get('view')==='brochure',false);

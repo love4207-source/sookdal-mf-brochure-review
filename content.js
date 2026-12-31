@@ -5,11 +5,11 @@ window.REVIEW_PAGES = [
     "title": "SOOKDAL",
     "nav": "표지",
     "old": "원본 P.1 · P.5 · P.11",
-    "reviewBefore": "로고 중심 표지였고, 대표 한상 사진이 뒤쪽에서 반복됩니다.",
-    "reviewAfter": "고기가 불 위에서 익는 순간을 표지에 씁니다. 로고와 짧은 메시지로 숙달이 어떤 식당인지 바로 전달합니다.",
+    "reviewBefore": "로고 중심 표지 / 대표 한상 이미지 반복",
+    "reviewAfter": "그릴링 사진 중심 표지 / 프리미엄 소고기와 테이블 서비스 강조",
     "headline": "SOOKDAL",
     "subhead": "Premium Korean BBQ",
-    "copy": "Premium beef, expertly grilled at your table.",
+    "copy": "Premium beef, grilled for you at the table.",
     "layout": "cover"
   },
   {
@@ -18,16 +18,16 @@ window.REVIEW_PAGES = [
     "title": "Our Story",
     "nav": "숙달의 시작",
     "old": "원본 P.2 · P.3 · P.6 · P.12 연혁",
-    "reviewBefore": "본사와 계열사 소개를 거쳐 숙달 브랜드가 등장합니다.",
-    "reviewAfter": "숙달이라는 이름의 의미와 문래 9테이블의 이야기를 먼저 소개합니다. 2016년 직영점부터 해외 진출로 이어진 성장 과정도 담습니다.",
+    "reviewBefore": "본사 및 계열사 소개 중심",
+    "reviewAfter": "숙달의 이름과 문래 9테이블 시작 / 2016년부터 해외 진출 연혁",
     "headline": "From Nine Tables to the World",
-    "subhead": "SOOKDAL means an experienced master.",
-    "copy": "SOOKDAL began in Seoul with a simple ambition: to make every Korean BBQ meal worth remembering. From a small nine-table restaurant in Mullae, our approach to carefully selected meat, Korean flavors and warm hospitality has travelled to international markets.",
+    "subhead": "SOOKDAL means “experienced master” in Korean.",
+    "copy": "From a nine-table restaurant in Seoul’s Mullae neighborhood, SOOKDAL has grown into a Korean BBQ brand with international experience. At the heart of that journey are carefully selected meats, distinctive Korean flavors and the warmth of dining together around the grill.",
     "layout": "story",
     "features": [
       [
         "2016",
-        "First restaurant",
+        "Company-operated restaurant",
         "Seoul, Korea"
       ],
       [
@@ -37,7 +37,7 @@ window.REVIEW_PAGES = [
       ],
       [
         "2019",
-        "Overseas markets",
+        "International presence",
         "Thailand & Japan"
       ],
       [
@@ -52,7 +52,7 @@ window.REVIEW_PAGES = [
       "2019 · Overseas market experience documented",
       "2022 · Further expansion in Jakarta"
     ],
-    "footnote": "Historical milestones based on company disclosure records and contemporary media reports.",
+    "footnote": "Historical milestones based on franchise disclosure records and contemporary media coverage.",
     "evidence": [
       "E01",
       "E02",
@@ -70,26 +70,26 @@ window.REVIEW_PAGES = [
     "title": "The Art of Aging",
     "nav": "프리미엄 소고기",
     "old": "원본 P.7(01) · P.9 THE MEAT",
-    "reviewBefore": "숙성 방식과 기술의 설명에 많은 지면을 사용합니다.",
-    "reviewAfter": "숙성꽃등심, 갈비살, 차돌박이를 실제 사진과 맛의 특징으로 소개합니다. 고기의 매력을 충분히 보여주는 지면으로 만들겠습니다.",
-    "headline": "The Art of Aged Beef",
-    "subhead": "Three signature cuts to explore.",
-    "copy": "From the richness of aged ribeye to the satisfying bite of boneless short rib and the delicate slices of brisket, SOOKDAL celebrates flavor, tenderness and the pleasure of premium beef grilled at the table.",
+    "reviewBefore": "숙성 방식 및 기술 설명 중심",
+    "reviewAfter": "숙성꽃등심·갈비살·차돌박이 실제 사진과 부위별 풍미 강조",
+    "headline": "Premium Beef, Cut by Cut",
+    "subhead": "Three distinctive cuts, three ways to enjoy the grill.",
+    "copy": "Beef is at the heart of the SOOKDAL menu. Aged ribeye, boneless short rib and thinly sliced brisket each offer a different character, inviting guests to discover the richness, texture and variety of Korean BBQ in one shared meal.",
     "layout": "cuts",
     "features": [
       [
         "Aged Beef Ribeye",
-        "A beautifully marbled cut with a rich, satisfying flavor.",
+        "Rich marbling, a tender bite and deep beef flavor.",
         "beef-cut-three"
       ],
       [
         "Boneless Beef Short Rib",
-        "A bold, beef-forward flavor with a satisfying bite.",
+        "Full-bodied beef flavor with a satisfying bite.",
         "beef-cut-two"
       ],
       [
         "Thin-Sliced Beef Brisket",
-        "Delicate slices that bring variety to the grill.",
+        "Delicate, savory slices for a different grilling experience.",
         "beef-thin-slices"
       ]
     ]
@@ -100,27 +100,27 @@ window.REVIEW_PAGES = [
     "title": "The SOOKDAL Table",
     "nav": "숙달의 메뉴",
     "old": "원본 P.5 · P.9 · P.10 THE MEAL",
-    "reviewBefore": "메뉴들이 나열되어 숙달에서 무엇을 주문하게 되는지 파악하기 어렵습니다.",
-    "reviewAfter": "저녁 소고기 세트와 점심 한상, 시그니처 5종으로 숙달에서의 식사를 보여줍니다. 대표 한상은 새로 촬영해 최종 지면에 사용하겠습니다.",
+    "reviewBefore": "식사 및 고기 메뉴 개별 나열",
+    "reviewAfter": "저녁 소고기 세트·점심 한상·시그니처 5종 / 대표 한상 촬영 예정",
     "headline": "A Table Worth Sharing",
-    "subhead": "Signature Korean flavors, from lunch to dinner.",
-    "copy": "At dinner, choose a beef platter to share over the grill. For lunch, enjoy satisfying Korean meals, from short rib pot rice to refreshing cold noodles. Korean sauces, accompaniments and signature dishes bring more flavor to every bite.",
+    "subhead": "Beef sets, Korean lunch favorites and signature dishes.",
+    "copy": "At dinner, premium beef sets are made for sharing, from a meal for two to a family gathering. Korean set meals, short rib pot rice and cold noodles offer another reason to visit at lunch. Signature dishes and Korean accompaniments make the menu distinctly SOOKDAL.",
     "layout": "menu",
     "features": [
       [
-        "Dinner · Share the grill",
-        "Sookdal Signature for Two · Aged Beef Assortment for Two · Premium Beef for Two · Beef Family for Four"
+        "Dinner · Beef sets",
+        "SOOKDAL Signature for Two · Aged Beef Assortment for Two · Premium Beef for Two · Beef Family for Four"
       ],
       [
-        "Lunch · A satisfying meal",
-        "Bulgogi Set · Galbi Set · Galbisal Sotbap · Mul Naengmyeon"
+        "Lunch · Korean favorites",
+        "Bulgogi Set (Marinated Beef) · Galbi Set (Marinated Short Rib) · Galbisal Sotbap (Beef Short Rib Pot Rice) · Mul Naengmyeon (Cold Noodles)"
       ]
     ],
     "highlights": [
       "Truffle Cream Risotto",
-      "Buldak Cream Risotto · Spicy Cream Risotto",
-      "Galbisal Sotbap · Beef Short Rib Pot Rice",
-      "Mugeunji Gui · Aged Kimchi Grilled in Perilla Oil",
+      "Buldak Cream Risotto (Spicy Cream Risotto)",
+      "Galbisal Sotbap (Beef Short Rib Pot Rice)",
+      "Mugeunji Gui (Aged Kimchi Grilled in Perilla Oil)",
       "Grilled Cheese"
     ],
     "menuPhotos": [
@@ -137,7 +137,7 @@ window.REVIEW_PAGES = [
         "Mul naengmyeon"
       ]
     ],
-    "footnote": "Illustrative menu selections. Final menu availability may vary by market."
+    "footnote": "Illustrative menu selections. Menu and lunch availability vary by market."
   },
   {
     "n": 5,
@@ -145,27 +145,27 @@ window.REVIEW_PAGES = [
     "title": "Masterfully Grilled",
     "nav": "테이블 서비스",
     "old": "원본 P.7(02) · P.9 THE BBQ · P.15 교육 지원",
-    "reviewBefore": "직원이 고기를 구워 준다는 사실을 주로 글로 설명합니다.",
-    "reviewAfter": "고기를 선택하고 직원이 테이블에서 구워 첫 한 점을 건네는 경험을 중심으로 구성합니다. 사진만 봐도 숙달의 서비스가 이해되도록 하겠습니다.",
+    "reviewBefore": "직원 그릴링 서비스 설명 위주",
+    "reviewAfter": "부위 안내 → 테이블 그릴링 → 첫 한 점 제공 / 고객 경험 시각화",
     "headline": "Your First Bite, Grilled for You",
-    "subhead": "Enjoy Korean BBQ with table-side service.",
-    "copy": "Discover the cuts with your server, enjoy the aroma and warmth of the grill, and savor each bite with Korean accompaniments. Our table-side service brings guests together around the grill.",
+    "subhead": "Korean BBQ with a personal touch.",
+    "copy": "Our team introduces the cuts, grills the beef at the table and helps guests enjoy the first bite with Korean accompaniments. Guests can relax, share a conversation and enjoy the meal together while the team takes care of the grill.",
     "layout": "service",
     "features": [
       [
         "01",
-        "Discover",
-        "Explore the cuts and flavors."
+        "Discover the cuts",
+        "Meet the different flavors and textures."
       ],
       [
         "02",
-        "Watch the grill",
-        "Enjoy the warmth of table-side grilling."
+        "Let us grill",
+        "Watch as the beef is grilled at your table."
       ],
       [
         "03",
-        "Share & savor",
-        "Enjoy the first bite together."
+        "Enjoy the first bite",
+        "Discover your favorite pairing and share the meal."
       ]
     ]
   },
@@ -175,32 +175,32 @@ window.REVIEW_PAGES = [
     "title": "Global Presence",
     "nav": "해외 매장과 공간",
     "old": "원본 P.4 GLOBAL MAP · P.8 THE SPACE · P.13 GLOBAL OPERATIONS",
-    "reviewBefore": "계열사 지도와 숙달의 해외 진출 이력, 공간 이미지가 함께 배치되어 있습니다.",
-    "reviewAfter": "태국·일본·미국·인도네시아 진출 이력과 숙달의 공간 콘셉트를 함께 제시합니다. 해외에서도 구현할 수 있는 식당의 분위기를 보여줍니다.",
-    "headline": "A Korean Experience, Across Borders",
-    "subhead": "From Seoul to international dining destinations.",
-    "copy": "SOOKDAL has introduced its Korean BBQ experience in markets including Thailand, Japan, the United States and Indonesia. A warm palette of wood, stone and intimate lighting creates a welcoming setting for shared meals.",
+    "reviewBefore": "계열사 및 숙달 글로벌 지도·공간 이미지 혼재",
+    "reviewAfter": "숙달 해외 진출 사례 4개국 / 실제 해외 외관 기록과 공간 콘셉트",
+    "headline": "A Korean BBQ Experience Across Borders",
+    "subhead": "An inviting space, inspired by Korean dining.",
+    "copy": "SOOKDAL has brought Korean BBQ to guests in Thailand, Japan, the United States and Indonesia. The restaurant design concept brings together warm wood, stone and intimate lighting, creating an inviting setting for shared meals, family gatherings and special occasions.",
     "layout": "markets",
     "features": [
       [
         "Thailand",
         "Bangkok",
-        "2019 · local records"
+        "2019 · Restaurant recorded"
       ],
       [
         "Japan",
         "Tokyo",
-        "2019–2020 · opening records"
+        "2019–2020 · Restaurant openings"
       ],
       [
         "United States",
         "Garden Grove",
-        "2024 · Eater LA feature"
+        "2024 · Featured by Eater LA"
       ],
       [
         "Indonesia",
         "Jakarta",
-        "2022 · opening record"
+        "2022 · Opening reported"
       ]
     ],
     "highlights": [
@@ -210,7 +210,7 @@ window.REVIEW_PAGES = [
       "Garden Grove · Media coverage",
       "Jakarta · 2022 opening recorded"
     ],
-    "footnote": "Selected international market examples from historical opening records and media features.",
+    "footnote": "Selected historical market examples based on opening records and media coverage.",
     "evidence": [
       "E06",
       "E09",
@@ -227,31 +227,31 @@ window.REVIEW_PAGES = [
     "title": "SOOKDAL in Numbers",
     "nav": "숙달을 선택하는 이유",
     "old": "원본 P.12 THE NUMBERS",
-    "reviewBefore": "기존 실적 페이지는 방콕점의 지표와 연혁이 혼재하고 집계 기준이 선명하지 않습니다.",
-    "reviewAfter": "2024년 해외 우수 단일점의 연매출 약 242만 달러를 가장 큰 숫자로 보여줍니다. 소고기·시그니처·그릴링 서비스가 숙달의 경쟁력임을 함께 전달합니다.",
+    "reviewBefore": "연혁 및 방콕점 실적 지표 혼재 / 집계 기간 불명확",
+    "reviewAfter": "2024년 해외 우수 단일점 실적 3개 지표 / 브랜드 경쟁력 3가지",
     "headline": "Why SOOKDAL?",
-    "subhead": "A distinctive guest experience. A documented overseas sales case.",
-    "copy": "Premium beef, memorable Korean flavors and attentive table-side grilling create a restaurant experience with a distinctive identity. A selected high-performing overseas location illustrates the brand’s commercial experience.",
+    "subhead": "A distinctive dining concept with reported overseas sales.",
+    "copy": "SOOKDAL brings together three compelling reasons to visit: carefully selected beef, signature Korean dishes and attentive table-side grilling. The 2024 results of a high-performing overseas restaurant provide a concrete point of reference for franchise discussions.",
     "layout": "sales",
     "features": [
       [
-        "Premium beef",
-        "A focused grilling experience built around carefully selected cuts."
+        "Premium positioning",
+        "A beef-led menu built around carefully selected cuts."
       ],
       [
-        "Signature flavors",
-        "Korean accompaniments and memorable signature dishes."
+        "More dining occasions",
+        "Beef sets for sharing and Korean lunch favorites."
       ],
       [
-        "Table-side hospitality",
-        "Thoughtful service that makes the meal an occasion."
+        "Recognizable service",
+        "Table-side grilling brings a personal touch to the guest experience."
       ]
     ],
     "metrics": [
       [
         "$2.42M",
-        "Annual reported sales",
-        "2024 · 12 months"
+        "Reported annual sales",
+        "Full year 2024"
       ],
       [
         "$201K",
@@ -260,11 +260,11 @@ window.REVIEW_PAGES = [
       ],
       [
         "$229K",
-        "Peak monthly sales",
+        "Highest monthly sales",
         "2024"
       ]
     ],
-    "footnote": "Selected overseas restaurant, calendar year 2024. Management-reported historical sales converted using the Fed 2024 annual average KRW/USD rate; rounded. Individual results vary. Sales do not represent profit or projected performance.",
+    "footnote": "Selected overseas restaurant, calendar year 2024. Company-reported sales converted to USD using the 2024 average KRW/USD rate published by the U.S. Federal Reserve; figures rounded. Individual results vary. Figures represent historical sales only; profitability and future performance depend on the market.",
     "evidence": [
       "E03",
       "E05",
@@ -282,28 +282,28 @@ window.REVIEW_PAGES = [
     "title": "A Taste That Travels",
     "nav": "공급 및 현지 조달",
     "old": "원본 P.10 · P.13 MADE BY KOREANS · P.15 SUPPLY SUPPORT",
-    "reviewBefore": "한국 소스 및 현지 조달에 대한 설명이 여러 페이지에 흩어져 있습니다.",
-    "reviewAfter": "개점 시 필요한 소스, 로스터, 기물, 유니폼과 현지 육류·식재료 조달을 한눈에 보여줍니다. 공급 품목과 조건은 각 시장의 개설 계획에 맞추겠습니다.",
-    "headline": "Korean Flavors & Local Supply",
-    "subhead": "Preparing the supplies for your restaurant.",
-    "copy": "SOOKDAL is preparing a coordinated opening supply program for Korean signature sauces, grills, tableware and branded uniforms. Together with our partners, we plan appropriate local sourcing and opening supplies for each market.",
+    "reviewBefore": "한국 소스 및 현지 조달 설명 분산",
+    "reviewAfter": "소스·로스터·기물·유니폼 초기 공급 및 현지 식재료 조달 계획",
+    "headline": "Opening Supply & Local Sourcing",
+    "subhead": "A recognizable SOOKDAL experience, adapted to your market.",
+    "copy": "We are developing an opening supply package that brings together key elements of the SOOKDAL experience: signature Korean sauces, table grills, tableware and branded uniforms. Local sourcing is planned with each partner, taking market availability and import requirements into account.",
     "layout": "supply",
     "features": [
       [
         "Signature sauces",
-        "Distinctive Korean flavors for the menu."
+        "Plan the range of distinctive Korean flavors."
       ],
       [
         "Grilling equipment",
-        "Equipment planning for the table-side experience."
+        "Select equipment suited to the restaurant format and local requirements."
       ],
       [
         "Tableware",
-        "A coordinated presentation for the dining table."
+        "Create a coordinated presentation for the dining table."
       ],
       [
         "Branded uniforms",
-        "A recognizable team and hospitality identity."
+        "Establish a recognizable team identity."
       ]
     ],
     "highlights": [
@@ -313,10 +313,10 @@ window.REVIEW_PAGES = [
       "Branded uniforms · range under review",
       "Local sourcing · market-specific"
     ],
-    "footnote": "Opening supply and delivery arrangements are developed for each market.",
+    "footnote": "Opening products, delivery and replenishment arrangements are developed for each market.",
     "localSupply": [
       "Local sourcing",
-      "Fresh meat, produce and other approved ingredients can be evaluated with local partners."
+      "Identify suitable meat, fresh produce and other ingredients with local partners, in line with agreed brand and market requirements."
     ]
   },
   {
@@ -325,37 +325,37 @@ window.REVIEW_PAGES = [
     "title": "Built for Consistency",
     "nav": "개점 및 운영 지원",
     "old": "원본 P.7(03) · P.15 THE SUPPORT · P.16 THE MANUAL PACKAGE",
-    "reviewBefore": "매뉴얼과 지원 내용이 개별 항목으로 소개됩니다.",
-    "reviewAfter": "입지 검토부터 메뉴·조달 계획, 직원 교육, 개점, 운영 지원까지 다섯 단계로 정리합니다. 준비 과정에서 본사와 무엇을 협의하게 되는지 한눈에 볼 수 있도록 합니다.",
-    "headline": "From Planning to Opening",
-    "subhead": "Working with franchise partners at each step.",
-    "copy": "SOOKDAL works with partners to develop a restaurant plan, prepare the menu and supply program, train the team and get ready for launch. Ongoing brand and quality guidance supports a consistent guest experience.",
+    "reviewBefore": "매뉴얼 및 지원 항목 개별 소개",
+    "reviewAfter": "입지·설계 → 메뉴·조달 → 교육 → 개점 → 지속 운영 5단계",
+    "headline": "Opening and Beyond",
+    "subhead": "A structured approach to working with franchise partners.",
+    "copy": "Our approach to partner support spans restaurant planning, menu and sourcing guidance, pre-opening training, launch preparation and ongoing operations. The aim is to prepare the local team for a consistent guest experience, from the kitchen to the table-side grill.",
     "layout": "journey",
     "features": [
       [
         "01",
-        "Plan the restaurant",
-        "Site, layout and brand concept."
+        "Site & restaurant planning",
+        "Review the location, layout and brand concept."
       ],
       [
         "02",
-        "Prepare the menu",
-        "Menu guidance and approved sourcing."
+        "Menu & sourcing",
+        "Plan the menu and opening supply range."
       ],
       [
         "03",
-        "Train the team",
-        "Kitchen, table-side grilling and service."
+        "Team training",
+        "Prepare the kitchen, grilling and service teams."
       ],
       [
         "04",
-        "Prepare for launch",
-        "Opening readiness and on-site coordination."
+        "Opening readiness",
+        "Coordinate launch preparation and readiness checks."
       ],
       [
         "05",
-        "Support ongoing operations",
-        "Brand and quality review."
+        "Ongoing guidance",
+        "Review brand presentation, guest experience and quality."
       ]
     ],
     "highlights": [
@@ -373,30 +373,30 @@ window.REVIEW_PAGES = [
     "title": "Store Formats & Investment Planning",
     "nav": "매장 모델",
     "old": "원본 P.14 · P.17 일부 / 신규 투자 페이지",
-    "reviewBefore": "개점 과정은 있지만 매장 규모와 좌석을 비교할 수 있는 지면이 없습니다.",
-    "reviewAfter": "주력 100평형(130석)과 소형 30평형(40석)을 예시로 비교합니다. 현지 투자비와 공급 계획은 실제 출점 상담에서 구체화합니다.",
-    "headline": "Two Restaurant Formats",
-    "subhead": "A compact location or a flagship dining destination.",
-    "copy": "Whether you are exploring a more intimate urban location or a larger destination restaurant, SOOKDAL can help review the site, seating, opening supplies and market-specific investment requirements.",
+    "reviewBefore": "점포 규모 및 좌석 비교 지면 부재",
+    "reviewAfter": "주력 100평형 130석 / 소형 30평형 40석 개설 예시",
+    "headline": "Find the Right SOOKDAL Format",
+    "subhead": "A flagship restaurant or a compact urban location.",
+    "copy": "The flagship concept offers a larger setting for group dining, while a compact concept provides an option for smaller sites. We review the proposed location, seating, equipment and opening requirements with the partner to develop an investment plan suited to the market.",
     "layout": "formats",
     "features": [
-      [
-        "Compact",
-        "~100 m²",
-        "40 seats · 10 tables",
-        "An intimate, flexible format for site review."
-      ],
       [
         "Flagship",
         "~330 m²",
         "130 seats · 29 tables",
-        "A larger format for group dining and destination locations."
+        "A destination format for groups, families and shared dining."
+      ],
+      [
+        "Compact",
+        "~100 m²",
+        "40 seats · 10 tables",
+        "A more intimate Korean BBQ setting for smaller sites."
       ]
     ],
     "highlights": [
-      "Site & fit-out",
+      "Location & fit-out",
       "Kitchen & grilling equipment",
-      "Opening supply & logistics",
+      "Opening supplies & logistics",
       "Working capital"
     ],
     "metrics": [
@@ -411,7 +411,7 @@ window.REVIEW_PAGES = [
         "130 seats · 29 tables"
       ]
     ],
-    "footnote": "Illustrative planning models only. Final layout, seating and commercial requirements depend on the specific site and market."
+    "footnote": "Illustrative planning models. Final layout, seating and investment requirements depend on the site and market."
   },
   {
     "n": 11,
@@ -419,27 +419,27 @@ window.REVIEW_PAGES = [
     "title": "Partner with SOOKDAL",
     "nav": "파트너십",
     "old": "원본 P.14 · P.15 · P.17 MASTER LICENSE BUSINESS MODEL",
-    "reviewBefore": "개점 과정, 지원 내용, 계약 구조가 여러 페이지에 나뉘어 있습니다.",
-    "reviewAfter": "현지 도시, 입지, 매장 규모와 운영 경험을 바탕으로 출점 상담을 제안하는 문구로 브로셔를 마무리합니다.",
+    "reviewBefore": "개점 과정·지원·계약 구조 분산",
+    "reviewAfter": "국가·도시·입지·운영 경험 기반 MF 출점 상담 제안",
     "headline": "Bring SOOKDAL to Your Market",
-    "subhead": "Let’s bring a memorable Korean BBQ experience to your market.",
-    "copy": "If you share our passion for memorable Korean dining, we would love to hear about your market. Tell us about your proposed city, site, restaurant format and operating experience, and let’s explore a master franchise opportunity with SOOKDAL.",
+    "subhead": "International master franchise opportunities.",
+    "copy": "We welcome conversations with experienced local operators and business partners interested in introducing SOOKDAL to their market. Share your development goals, operating experience and proposed location, and let’s explore a restaurant format and opening plan suited to your market.",
     "layout": "contact",
     "features": [
       [
         "01",
         "Introduce your market",
-        "City, neighborhood and proposed site."
+        "City, target guests and preferred location."
       ],
       [
         "02",
-        "Tell us about your team",
-        "Restaurant and operating experience."
+        "Share your experience",
+        "Your team, restaurant experience and development goals."
       ],
       [
         "03",
         "Explore the opportunity",
-        "Discuss the restaurant format and next steps."
+        "Discuss the format and next steps with SOOKDAL."
       ]
     ],
     "cta": [
