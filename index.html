@@ -1,90 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SOOKDAL 2027 해외 MF 브로셔 개편 방향 검토안 · 11페이지 전후 비교, 영문 문구 제안, 이미지 후보 및 공개 자료 근거.">
-  <title>SOOKDAL | MF 브로셔 개편 검토안</title>
-  <link rel="stylesheet" href="style.css?v=20261231-4">
+  <meta name="description" content="숙달 해외 MF 브로셔 11페이지 개편안. 기존 구성 및 영문 지면 예시.">
+  <title>숙달 해외 MF 브로셔 개편안</title>
+  <link rel="stylesheet" href="style.css?v=20261231-5">
 </head>
 <body>
-  <a href="#pages" class="skip">페이지별 개편안으로 이동</a>
-  <header class="hero">
-    <div class="hero-photo" aria-hidden="true"><img src="assets/tableside-grill.jpg" alt=""></div>
-    <div class="hero-content">
-      <div class="wordmark">SOOKDAL<span>PREMIUM KOREAN BBQ</span></div>
-      <p class="eyebrow">2027 OVERSEAS MF · DIRECTION REVIEW</p>
-      <h1>해외 MF 브로셔<br><span>개편 방향 검토안</span></h1>
-      <p class="hero-intro">숙달의 고기와 한식의 맛, 테이블 서비스에 매력을 느끼고 해외 사업 기회를 검토할 수 있도록, 기존 17페이지를 11개 영문 지면으로 재구성한 방향 검토안입니다.</p>
-      <div class="hero-meta"><span>11개 영문 지면 미리보기</span><span>기존 구성과 TO BE 비교</span><span>실제 보유 자료 기반</span></div>
-      <p class="hero-caption">검토용 후보 비주얼 · 기존 2027 브로셔의 이미지</p>
+  <a class="skip" href="#pages">개편 지면으로 이동</a>
+  <header class="review-header" id="overview">
+    <div class="review-shell">
+      <div class="masthead"><span class="masthead-brand">SOOKDAL</span><span>2027 해외 MF 브로셔 · 개편 제안</span></div>
+      <h1>숙달 브로셔를<br>이렇게 구성하겠습니다.</h1>
+      <p class="intro-lead">숙달의 고기와 그릴링 서비스가 매력적으로 느껴지고, 내 시장에서도 이 식당을 운영해 보고 싶다는 생각이 드는 브로셔를 만들려고 합니다.</p>
+      <p class="intro-text">기존 17페이지는 11페이지로 정리하고, 숙달의 시작과 소고기·메뉴·테이블 서비스를 앞에 배치하겠습니다. 뒤에는 해외 실적, 개점 공급과 운영 지원, 매장 규모 및 파트너 상담 내용을 이어갑니다. 아래 구성과 영문 표현으로 진행하면 좋을지 의견 부탁드립니다.</p>
     </div>
   </header>
-  <div class="topbar">
-    <div class="shell topbar-inner">
-      <div class="top-title"><span class="status-dot"></span> <strong>검토 단계</strong> <span class="top-divider"></span> V0.3 · Direction proposal</div>
-      <div class="actions"><button id="previewMode" class="button dark" type="button" aria-pressed="false">브로셔 지면만 보기</button><button id="copyNotes" class="button subtle" type="button">검토 메모 복사</button><button id="printPage" class="button subtle" type="button">인쇄 / PDF</button></div>
+  <div class="review-toolbar">
+    <div class="review-shell toolbar-inner">
+      <span class="toolbar-title">11페이지 개편안</span>
+      <div class="toolbar-actions">
+        <button id="previewMode" class="action-button primary" type="button" aria-pressed="false">브로셔만 보기</button>
+        <button id="copyNotes" class="action-button" type="button">의견 복사</button>
+        <button id="printPage" class="action-button" type="button">인쇄</button>
+      </div>
     </div>
   </div>
-  <div class="shell dashboard">
-    <aside class="sidebar" aria-label="페이지 목차">
-      <div class="side-inner">
-        <a class="side-overview" href="#overview">개편 방향 개요 <span>↗</span></a>
-        <div class="nav-heading">PART 01 <span>Brand</span></div>
-        <nav id="brandNav" class="nav-list"></nav>
-        <div class="nav-heading">PART 02 <span>Master Franchise</span></div>
-        <nav id="businessNav" class="nav-list"></nav>
-        <div class="nav-heading">RESEARCH</div>
-        <a class="side-research" href="#evidence">연혁·실적 근거표 <span>↗</span></a>
-        <a class="side-research" href="#decisions">최종 협의 항목 <span>↗</span></a>
-        <div class="progress"><span>검토 표시</span><strong id="reviewProgress">0 / 11</strong><div class="meter"><div id="meterFill"></div></div><small>의견 기록은 현재 브라우저에만 보관됩니다.</small></div>
-      </div>
-    </aside>
-    <main>
-      <section class="intro-block" id="overview">
-        <div class="section-kicker">01 / REVIEW PURPOSE</div>
-        <h2>브로셔 개편의 방향</h2>
-        <p class="lead">첫 6페이지에서 숙달을 먹어보고 싶은 브랜드로 이해시키고, 7페이지의 실적으로 신뢰를 더한 다음, 8–11페이지에서 실제 출점을 상상하고 상담할 수 있도록 구성합니다.</p>
-        <div class="strategy-grid">
-          <article><span class="strategy-id">P.1–5</span><h3>Desire</h3><p>불 위의 소고기, 숙달의 이름과 역사, 시그니처 메뉴와 테이블 그릴링으로 방문하고 싶은 식당이라는 인상을 형성.</p></article>
-          <article><span class="strategy-id">P.6–7</span><h3>Credibility</h3><p>해외 진출의 기록과 우수 단일점 매출, 고객이 체감하는 차이를 함께 보여주며 사업 검토의 신뢰를 형성.</p></article>
-          <article><span class="strategy-id">P.8–11</span><h3>Opportunity</h3><p>공급·운영 지원, 면적별 개설 모델, 파트너 상담 흐름을 소개해 현지 출점을 구체적으로 떠올릴 수 있게 구성.</p></article>
-        </div>
-        <div class="notice"><strong>이번 보완</strong><span>보유 메뉴북·메뉴/서비스 기준 자료·기존 브랜드 이미지·개점 체크리스트를 활용해 대표 부위, 세트·시그니처 메뉴, 그릴링 서비스, 해외 사례, 공급·운영 지원 등을 실제 영문 브로셔 지면의 초안 형태로 배치했습니다. 신규 상차림과 공급 품목은 승인·촬영 진행 후 확정합니다.</span></div>
-        <div class="review-legend"><span><i class="dot green"></i> 기존 자료 후보</span><span><i class="dot amber"></i> 확보·검증 후 반영</span><span><i class="dot gold"></i> 영문 초안</span></div>
-      </section>
-      <section id="pages" aria-label="11페이지 개편 비교">
-        <div class="section-header"><div><div class="section-kicker">02 / PAGE-BY-PAGE</div><h2>전·후 비교</h2></div><p>각 페이지의 영문 지면을 실제로 읽고 기존 대비 달라진 내용을 확인하세요. 상단의 ‘브로셔 지면만 보기’를 선택하면 11페이지를 연속으로 읽을 수 있습니다.</p></div>
-        <div id="pageList"></div>
-      </section>
-      <section class="evidence-section" id="evidence" aria-label="연혁 및 실적 근거">
-        <div class="section-header"><div><div class="section-kicker">03 / RESEARCH & SOURCES</div><h2>연혁·실적 근거 검토</h2></div><p>공개 문서·당시 기사·현지 방문 기록의 확인 결과와 채택 여부 판단 근거입니다. 기사에 실린 수치는 보도 당시의 범위로 관리합니다.</p></div>
-        <div class="findings">
-          <article class="finding strong"><div class="finding-tag">핵심 발견</div><span class="finding-number">2016.12.26</span><h3>직영점 시작 기록</h3><p>대외 공개 정보공개서 사본 p.10의 직영점 시작일. 브랜드 론칭(2016년 11월 보도), 가맹사업 시작(2017년 7월 4일 공시)을 구별할 수 있습니다.</p><a href="#E03">근거 E03</a></article>
-          <article class="finding"><div class="finding-tag">역사적 성장</div><span class="finding-number">9 / 10</span><h3>문래 9테이블 / 초기 10가맹점</h3><p>문래 초기 규모와 2017년 10개 가맹점 달성 관련 보도를 확인했습니다. 두 수치는 각각 시작 스토리와 초기 성장 사례입니다.</p><a href="#E04">초기 가맹</a> · <a href="#E05">문래 매장</a></article>
-          <article class="finding"><div class="finding-tag">익명 우수 사례</div><span class="finding-number">$2.42M</span><h3>2024년 해외 단일점 연매출</h3><p>회사 월별 집계 12개월 합계의 USD 환산 수치. 비교 가능한 2024~2025년 완결 실적 중 우수 연매출 사례입니다.</p><a href="#E18">근거 E18</a></article>
-        </div>
-        <div class="evidence-note"><strong>권장 공개 표현</strong> 2016년 직영점 시작, 2017년 가맹사업 개시, 2019년 전후 해외시장 경험, 2020년 신바시·2022년 자카르타 개점 이력 및 익명 2024년 우수 단일점 매출을 중심으로 제시합니다. 2014년 및 국내외 점포 수는 범위 확인 후 채택합니다.</div>
-        <div class="table-wrap" role="region" aria-label="웹 조사 근거표" tabindex="0"><table><thead><tr><th>시점</th><th>확인된 기록</th><th>검증 상태 및 활용 판단</th><th>공개 출처</th></tr></thead><tbody id="evidenceBody"></tbody></table></div>
-        <p class="caption">검증 상태는 조사한 공개 기록의 유형과 문구의 확인 수준을 나타냅니다. 기사로 확인한 재무 수치에 대한 독립 회계 검증을 의미하지 않습니다. 출처 링크는 해당 외부 사이트로 이동합니다.</p>
-      </section>
-      <section class="decisions" id="decisions">
-        <div class="section-header"><div><div class="section-kicker">04 / FOR DISCUSSION</div><h2>최종 제작 전 협의 항목</h2></div><p>의견 조율 후 최종 페이지와 문구를 확정하기 위한 체크 항목입니다.</p></div>
-        <div class="decision-grid">
-          <article><h3>브랜드 및 이미지</h3><ul><li>대표 표지 사진 및 글로벌 로고 선정</li><li>소고기 중심 메뉴, 공통 시그니처와 서비스의 최종 소개 범위</li><li>실제 촬영 사진, 기존 콘셉트 비주얼의 최종 용도 지정</li></ul></article>
-          <article><h3>실적 및 진출 현황</h3><ul><li>브랜드 시작 연도와 역사적 성과 표기</li><li>해외 운영 국가, 매장 상태 및 기준일</li><li>익명 우수 단일점 매출의 집계 정의 및 최종 문구 승인</li></ul></article>
-          <article><h3>MF 사업 내용</h3><ul><li>본사 공급 품목과 단계별 운영 지원 범위</li><li>30평형·100평형 검토 모델 및 시장별 개설 견적</li><li>최종 문의처·CTA와 자료 관리 책임 확정</li></ul></article>
-        </div>
-        <div class="closing"><div><div class="wordmark compact">SOOKDAL<span>PREMIUM KOREAN BBQ</span></div><p>매력적인 고객 경험에서 실행 가능한 MF 파트너십으로 이어지는 브로셔를 목표로 합니다.</p></div><button class="button light" id="copyBottom" type="button">페이지별 검토 메모 복사</button></div>
-      </section>
-    </main>
-  </div>
-  <footer class="shell footer"><strong>SOOKDAL · MF BROCHURE DIRECTION REVIEW</strong><span>검토용 기획 초안 · 조사 기준 2026.12.31</span><a href="#overview">위로 ↑</a></footer>
+  <main class="review-shell">
+    <nav class="page-index" aria-label="브로셔 목차">
+      <span>목차</span>
+      <div id="pageNav"></div>
+    </nav>
+    <section id="pages" aria-label="11페이지 개편안">
+      <div id="pageList"></div>
+    </section>
+    <section class="closing-note">
+      <p>촬영과 실적 표기, 공급 품목 및 시장별 견적은 제가 정리해서 실제 제작에 반영하겠습니다. 이번에는 11페이지의 흐름과 문구가 적절한지 의견 부탁드립니다.</p>
+      <details class="source-details" id="evidence">
+        <summary>연혁 및 실적의 조사 근거</summary>
+        <p>공개 자료에서 확인한 과거 연혁과 익명 우수 매장 실적의 근거입니다. 회사 집계 및 환율에 기반한 실적은 해당 매장의 과거 매출입니다.</p>
+        <div class="table-wrap"><table><thead><tr><th>시점</th><th>확인 내용</th><th>활용 근거</th><th>출처</th></tr></thead><tbody id="evidenceBody"></tbody></table></div>
+      </details>
+    </section>
+  </main>
+  <footer class="review-shell review-footer"><span>SOOKDAL · 2027 MF BROCHURE</span><span>개편 방향 제안 · V0.4</span></footer>
   <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
-<script src="content.js?v=20261231-4"></script>
-<script src="app.js?v=20261231-4"></script>
+  <script src="content.js?v=20261231-5"></script>
+  <script src="app.js?v=20261231-5"></script>
 </body>
 </html>
-
-
-
