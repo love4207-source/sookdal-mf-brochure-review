@@ -106,9 +106,11 @@ td a { display:block;text-decoration:underline;text-underline-offset:3px;overflo
 .signature-strip span { padding:0;border:0;font-size:12px }
 .signature-strip span:not(:last-child)::after { content:' / ';color:var(--sheet-accent);padding-left:6px }
 .signature-strip>div { gap:7px 8px }
-.sheet-cover { padding:0;background:#1d1e1b;min-height:0 }
+.sheet-cover { padding:0;background:#080403;min-height:0 }
 .sheet-cover .sheet-body { min-height:490px }
-.cover-content { padding-left:52px }
+.cover-content { padding-left:52px;background:#080403 }
+.cover-logo { mix-blend-mode:normal }
+.cover-visual:after { background:linear-gradient(90deg,#08040360,transparent 40%) }
 .cover-visual { min-height:490px }
 .cover-copy { font-size:clamp(24px,3.7vw,38px);max-width:360px }
 .cover-purpose { letter-spacing:.08em }

@@ -9,7 +9,7 @@
   function persist(key, value) { try { localStorage.setItem(prefix + key, value); } catch (_) {} }
 
   function sheetImage(id, alt, caption = '', className = '') {
-    return `<figure class="sheet-image ${className}"><img loading="lazy" src="assets/${esc(id)}.jpg" alt="${esc(alt)}">${caption?`<figcaption>${esc(caption)}</figcaption>`:''}</figure>`;
+    return `<figure class="sheet-image ${className}"><img src="assets/${esc(id)}.jpg" alt="${esc(alt)}">${caption?`<figcaption>${esc(caption)}</figcaption>`:''}</figure>`;
   }
   function sheetTitle(p) {
     return `<div class="sheet-title"><h4>${esc(p.headline)}</h4><p class="sheet-subhead">${esc(p.subhead)}</p><p class="sheet-text">${esc(p.copy)}</p></div>`;
