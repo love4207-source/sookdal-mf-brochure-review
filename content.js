@@ -25,7 +25,7 @@ window.REVIEW_PAGES = [
     "nav": "숙달의 시작",
     "old": "원본 P.2 · P.3 · P.6 · P.12 연혁",
     "reviewBefore": "본사 및 계열사 소개 중심",
-    "reviewAfter": "문래 9테이블 시작 / 2016~2026년 성장 연혁 / 기존 브랜드 이미지 활용",
+    "reviewAfter": "문래 9테이블 시작 / 2016~2026년 성장 연혁·캄보디아 MF 계약 완료 / 기존 브랜드 이미지 활용",
     "headline": "From Nine Tables to the World",
     "subhead": "SOOKDAL means “experienced master” in Korean.",
     "copy": "From a nine-table restaurant in Seoul’s Mullae neighborhood, SOOKDAL has grown into a Korean BBQ brand with international experience. At the heart of that journey are carefully selected meats, distinctive Korean flavors and the warmth of dining together around the grill.",
@@ -53,7 +53,7 @@ window.REVIEW_PAGES = [
       ],
       [
         "2026",
-        "Planned market entry",
+        "MF agreement signed",
         "Cambodia"
       ]
     ],
@@ -62,9 +62,9 @@ window.REVIEW_PAGES = [
       "2017 · Franchise business begins",
       "2019 · Overseas market experience documented",
       "2022 · Further expansion in Jakarta",
-      "2026 · Cambodia (planned)"
+      "2026 · Cambodia MF agreement signed"
     ],
-    "footnote": "Historical milestones based on franchise disclosure records and contemporary media coverage. Cambodia is a planned 2026 market.",
+    "footnote": "Historical milestones based on franchise disclosure records and contemporary media coverage. Cambodia’s 2026 master franchise agreement is company-confirmed; the restaurant opening is planned.",
     "evidence": [
       "E01",
       "E02",
@@ -103,14 +103,14 @@ window.REVIEW_PAGES = [
         ],
         [
           "2026",
-          "해외 진출 예정",
+          "MF 계약 완료",
           "캄보디아"
         ]
       ],
       "captions": [
         "브랜드 이미지"
       ],
-      "footnote": "가맹사업 정보공개서 및 당시 언론 보도를 바탕으로 정리한 연혁입니다. 캄보디아는 2026년 진출 예정 시장입니다."
+      "footnote": "가맹사업 정보공개서 및 당시 언론 보도를 바탕으로 정리한 연혁입니다. 캄보디아는 회사 확인 기준 2026년 MF 계약 완료, 매장 개점 예정입니다."
     }
   },
   {
@@ -299,10 +299,10 @@ window.REVIEW_PAGES = [
     "nav": "해외 매장과 공간",
     "old": "원본 P.4 GLOBAL MAP · P.8 THE SPACE · P.13 GLOBAL OPERATIONS",
     "reviewBefore": "계열사 및 숙달 글로벌 지도·공간 이미지 혼재",
-    "reviewAfter": "태국·일본·인도네시아 진출 사례 / 캄보디아(2026년 예정) / 기존 외관·공간 이미지 활용",
+    "reviewAfter": "태국·일본·인도네시아 진출 사례 / 캄보디아(2026년 MF 계약 완료·개점 예정) / 기존 외관·공간 이미지 활용",
     "headline": "A Korean BBQ Experience Across Borders",
     "subhead": "An inviting space, inspired by Korean dining.",
-    "copy": "SOOKDAL has brought Korean BBQ to guests in Thailand, Japan and Indonesia, with Cambodia planned for 2026. The restaurant design concept brings together warm wood, stone and intimate lighting, creating an inviting setting for shared meals, family gatherings and special occasions.",
+    "copy": "SOOKDAL has brought Korean BBQ to guests in Thailand, Japan and Indonesia. A master franchise agreement for Cambodia was signed in 2026, with the restaurant opening planned. The restaurant design concept brings together warm wood, stone and intimate lighting, creating an inviting setting for shared meals, family gatherings and special occasions.",
     "layout": "markets",
     "features": [
       [
@@ -322,8 +322,8 @@ window.REVIEW_PAGES = [
       ],
       [
         "Cambodia",
-        "Market development",
-        "2026 · Planned"
+        "2026 · MF agreement signed",
+        "Opening planned"
       ]
     ],
     "highlights": [
@@ -331,9 +331,9 @@ window.REVIEW_PAGES = [
       "Bangkok · 2019 documented",
       "Tokyo · 2019 / 2020 openings",
       "Jakarta · 2022 opening recorded",
-      "Cambodia · 2026 (planned)"
+      "Cambodia · 2026 MF agreement signed (opening planned)"
     ],
-    "footnote": "Selected historical market examples based on opening records and media coverage. Cambodia is shown as a planned 2026 market.",
+    "footnote": "Selected historical market examples based on opening records and media coverage. Cambodia’s 2026 master franchise agreement is company-confirmed, with the restaurant opening planned.",
     "evidence": [
       "E06",
       "E09",
@@ -346,7 +346,7 @@ window.REVIEW_PAGES = [
     "ko": {
       "headline": "세계로 이어지는 한식 BBQ 경험",
       "subhead": "한국의 식사 문화에서 영감을 받은 편안한 공간.",
-      "copy": "숙달은 태국, 일본, 인도네시아의 고객에게 한식 BBQ를 선보였으며, 2026년 캄보디아 진출을 예정하고 있습니다. 따뜻한 목재와 석재, 은은한 조명의 매장 디자인을 통해 함께하는 식사, 가족 모임 및 특별한 날을 위한 편안한 공간을 제공합니다.",
+      "copy": "숙달은 태국, 일본, 인도네시아의 고객에게 한식 BBQ를 선보였습니다. 캄보디아는 2026년 MF 계약을 완료했으며, 매장 개점 예정입니다. 따뜻한 목재와 석재, 은은한 조명의 매장 디자인을 통해 함께하는 식사, 가족 모임 및 특별한 날을 위한 편안한 공간을 제공합니다.",
       "features": [
         [
           "태국",
@@ -365,15 +365,15 @@ window.REVIEW_PAGES = [
         ],
         [
           "캄보디아",
-          "시장 진출",
-          "2026년 · 예정"
+          "2026년 · MF 계약 완료",
+          "개점 예정"
         ]
       ],
       "captions": [
         "태국 · 과거 이미지 기록",
         "브랜드 공간 디자인 콘셉트"
       ],
-      "footnote": "개점 기록과 언론 보도를 바탕으로 선정한 과거 해외 진출 사례입니다. 캄보디아는 2026년 예정 시장으로 표시했습니다."
+      "footnote": "개점 기록 및 언론 보도를 바탕으로 선정한 해외 진출 사례입니다. 캄보디아는 회사 확인 기준 2026년 MF 계약 완료, 매장 개점 예정입니다."
     }
   },
   {
@@ -1026,10 +1026,10 @@ window.REVIEW_EVIDENCE = [
   },
   {
     "id": "E19",
-    "date": "2026년 예정",
-    "claim": "2026년 캄보디아 시장 진출 예정",
-    "type": "회사 계획",
-    "reason": "개점 시점 확정 전 예정 시장으로 표기합니다.",
+    "date": "2026년",
+    "claim": "캄보디아 MF 계약 완료",
+    "type": "회사 확인",
+    "reason": "MF 계약 완료. 매장 개점 예정.",
     "sources": []
   }
 ];
