@@ -6,7 +6,7 @@ window.REVIEW_PAGES = [
     "nav": "표지",
     "old": "원본 P.1 · P.5 · P.11",
     "reviewBefore": "로고 중심 표지 / 대표 한상 이미지 반복",
-    "reviewAfter": "그릴링 사진 중심 표지 / 프리미엄 소고기와 테이블 서비스 강조",
+    "reviewAfter": "기존 그릴링 이미지·숙달 로고 활용 / 프리미엄 소고기와 테이블 서비스 강조",
     "headline": "SOOKDAL",
     "subhead": "Premium Korean BBQ",
     "copy": "Premium beef, grilled for you at the table.",
@@ -25,7 +25,7 @@ window.REVIEW_PAGES = [
     "nav": "숙달의 시작",
     "old": "원본 P.2 · P.3 · P.6 · P.12 연혁",
     "reviewBefore": "본사 및 계열사 소개 중심",
-    "reviewAfter": "숙달의 이름과 문래 9테이블 시작 / 2016년부터 해외 진출 연혁",
+    "reviewAfter": "문래 9테이블 시작 / 2016~2026년 성장 연혁 / 기존 브랜드 이미지 활용",
     "headline": "From Nine Tables to the World",
     "subhead": "SOOKDAL means “experienced master” in Korean.",
     "copy": "From a nine-table restaurant in Seoul’s Mullae neighborhood, SOOKDAL has grown into a Korean BBQ brand with international experience. At the heart of that journey are carefully selected meats, distinctive Korean flavors and the warmth of dining together around the grill.",
@@ -50,15 +50,21 @@ window.REVIEW_PAGES = [
         "2022",
         "Further expansion",
         "Jakarta"
+      ],
+      [
+        "2026",
+        "Planned market entry",
+        "Cambodia"
       ]
     ],
     "highlights": [
       "2016 · First company-operated restaurant",
       "2017 · Franchise business begins",
       "2019 · Overseas market experience documented",
-      "2022 · Further expansion in Jakarta"
+      "2022 · Further expansion in Jakarta",
+      "2026 · Cambodia (planned)"
     ],
-    "footnote": "Historical milestones based on franchise disclosure records and contemporary media coverage.",
+    "footnote": "Historical milestones based on franchise disclosure records and contemporary media coverage. Cambodia is a planned 2026 market.",
     "evidence": [
       "E01",
       "E02",
@@ -67,7 +73,8 @@ window.REVIEW_PAGES = [
       "E05",
       "E09",
       "E10",
-      "E12"
+      "E12",
+      "E19"
     ],
     "ko": {
       "headline": "9개 테이블에서 세계로",
@@ -93,12 +100,17 @@ window.REVIEW_PAGES = [
           "2022",
           "해외시장 추가 진출",
           "인도네시아 자카르타"
+        ],
+        [
+          "2026",
+          "해외 진출 예정",
+          "캄보디아"
         ]
       ],
       "captions": [
         "브랜드 이미지"
       ],
-      "footnote": "가맹사업 정보공개서 및 당시 언론 보도를 바탕으로 정리한 연혁입니다."
+      "footnote": "가맹사업 정보공개서 및 당시 언론 보도를 바탕으로 정리한 연혁입니다. 캄보디아는 2026년 진출 예정 시장입니다."
     }
   },
   {
@@ -108,7 +120,7 @@ window.REVIEW_PAGES = [
     "nav": "프리미엄 소고기",
     "old": "원본 P.7(01) · P.9 THE MEAT",
     "reviewBefore": "숙성 방식 및 기술 설명 중심",
-    "reviewAfter": "숙성꽃등심·갈비살·차돌박이 실제 사진과 부위별 풍미 강조",
+    "reviewAfter": "숙성꽃등심·갈비살·차돌박이 보유 사진 및 부위별 풍미 강조",
     "headline": "Premium Beef, Cut by Cut",
     "subhead": "Three distinctive cuts, three ways to enjoy the grill.",
     "copy": "Beef is at the heart of the SOOKDAL menu. Aged ribeye, boneless short rib and thinly sliced brisket each offer a different character, inviting guests to discover the richness, texture and variety of Korean BBQ in one shared meal.",
@@ -157,7 +169,7 @@ window.REVIEW_PAGES = [
     "nav": "숙달의 메뉴",
     "old": "원본 P.5 · P.9 · P.10 THE MEAL",
     "reviewBefore": "식사 및 고기 메뉴 개별 나열",
-    "reviewAfter": "저녁 소고기 세트·점심 한상·시그니처 5종 / 대표 한상 촬영 예정",
+    "reviewAfter": "저녁 소고기 세트·점심 한상·시그니처 5종 / 기존 소고기 및 개별 메뉴 이미지 활용",
     "headline": "A Table Worth Sharing",
     "subhead": "Beef sets, Korean lunch favorites and signature dishes.",
     "copy": "At dinner, premium beef sets are made for sharing, from a meal for two to a family gathering. Korean set meals, short rib pot rice and cold noodles offer another reason to visit at lunch. Signature dishes and Korean accompaniments make the menu distinctly SOOKDAL.",
@@ -180,6 +192,10 @@ window.REVIEW_PAGES = [
       "Grilled Cheese"
     ],
     "menuPhotos": [
+      [
+        "beef-cut-two",
+        "Boneless beef short rib"
+      ],
       [
         "cream-rice-dish",
         "Cream risotto"
@@ -216,6 +232,7 @@ window.REVIEW_PAGES = [
         "구워 먹는 치즈"
       ],
       "captions": [
+        "갈비살",
         "크림 리조또",
         "구워 먹는 치즈",
         "물냉면"
@@ -230,7 +247,7 @@ window.REVIEW_PAGES = [
     "nav": "테이블 서비스",
     "old": "원본 P.7(02) · P.9 THE BBQ · P.15 교육 지원",
     "reviewBefore": "직원 그릴링 서비스 설명 위주",
-    "reviewAfter": "부위 안내 → 테이블 그릴링 → 첫 한 점 제공 / 고객 경험 시각화",
+    "reviewAfter": "기존 그릴링 사진 2종 / 부위 안내·테이블 그릴링·첫 한 점 서비스 설명",
     "headline": "Your First Bite, Grilled for You",
     "subhead": "Korean BBQ with a personal touch.",
     "copy": "Our team introduces the cuts, grills the beef at the table and helps guests enjoy the first bite with Korean accompaniments. Guests can relax, share a conversation and enjoy the meal together while the team takes care of the grill.",
@@ -282,10 +299,10 @@ window.REVIEW_PAGES = [
     "nav": "해외 매장과 공간",
     "old": "원본 P.4 GLOBAL MAP · P.8 THE SPACE · P.13 GLOBAL OPERATIONS",
     "reviewBefore": "계열사 및 숙달 글로벌 지도·공간 이미지 혼재",
-    "reviewAfter": "태국·일본·인도네시아 진출 사례 / 캄보디아(예정) / 공간 콘셉트",
+    "reviewAfter": "태국·일본·인도네시아 진출 사례 / 캄보디아(2026년 예정) / 기존 외관·공간 이미지 활용",
     "headline": "A Korean BBQ Experience Across Borders",
     "subhead": "An inviting space, inspired by Korean dining.",
-    "copy": "SOOKDAL has brought Korean BBQ to guests in Thailand, Japan and Indonesia, with Cambodia planned as a future market. The restaurant design concept brings together warm wood, stone and intimate lighting, creating an inviting setting for shared meals, family gatherings and special occasions.",
+    "copy": "SOOKDAL has brought Korean BBQ to guests in Thailand, Japan and Indonesia, with Cambodia planned for 2026. The restaurant design concept brings together warm wood, stone and intimate lighting, creating an inviting setting for shared meals, family gatherings and special occasions.",
     "layout": "markets",
     "features": [
       [
@@ -306,7 +323,7 @@ window.REVIEW_PAGES = [
       [
         "Cambodia",
         "Market development",
-        "Planned"
+        "2026 · Planned"
       ]
     ],
     "highlights": [
@@ -314,9 +331,9 @@ window.REVIEW_PAGES = [
       "Bangkok · 2019 documented",
       "Tokyo · 2019 / 2020 openings",
       "Jakarta · 2022 opening recorded",
-      "Cambodia · Planned"
+      "Cambodia · 2026 (planned)"
     ],
-    "footnote": "Selected historical market examples based on opening records and media coverage. Cambodia is shown as a planned market.",
+    "footnote": "Selected historical market examples based on opening records and media coverage. Cambodia is shown as a planned 2026 market.",
     "evidence": [
       "E06",
       "E09",
@@ -329,7 +346,7 @@ window.REVIEW_PAGES = [
     "ko": {
       "headline": "세계로 이어지는 한식 BBQ 경험",
       "subhead": "한국의 식사 문화에서 영감을 받은 편안한 공간.",
-      "copy": "숙달은 태국, 일본, 인도네시아의 고객에게 한식 BBQ를 선보였으며, 캄보디아 진출을 예정하고 있습니다. 따뜻한 목재와 석재, 은은한 조명의 매장 디자인을 통해 함께하는 식사, 가족 모임 및 특별한 날을 위한 편안한 공간을 제공합니다.",
+      "copy": "숙달은 태국, 일본, 인도네시아의 고객에게 한식 BBQ를 선보였으며, 2026년 캄보디아 진출을 예정하고 있습니다. 따뜻한 목재와 석재, 은은한 조명의 매장 디자인을 통해 함께하는 식사, 가족 모임 및 특별한 날을 위한 편안한 공간을 제공합니다.",
       "features": [
         [
           "태국",
@@ -349,14 +366,14 @@ window.REVIEW_PAGES = [
         [
           "캄보디아",
           "시장 진출",
-          "예정"
+          "2026년 · 예정"
         ]
       ],
       "captions": [
         "태국 · 과거 이미지 기록",
         "브랜드 공간 디자인 콘셉트"
       ],
-      "footnote": "개점 기록과 언론 보도를 바탕으로 선정한 과거 해외 진출 사례입니다. 캄보디아는 예정 시장으로 표시했습니다."
+      "footnote": "개점 기록과 언론 보도를 바탕으로 선정한 과거 해외 진출 사례입니다. 캄보디아는 2026년 예정 시장으로 표시했습니다."
     }
   },
   {
@@ -366,7 +383,7 @@ window.REVIEW_PAGES = [
     "nav": "숙달을 선택하는 이유",
     "old": "원본 P.12 THE NUMBERS",
     "reviewBefore": "연혁 및 방콕점 실적 지표 혼재 / 집계 기간 불명확",
-    "reviewAfter": "2024년 해외 우수 단일점 실적 3개 지표 / 브랜드 경쟁력 3가지",
+    "reviewAfter": "2024년 해외 우수 단일점 연매출·월평균·최고 월매출 / 브랜드 경쟁력 3가지",
     "headline": "Why SOOKDAL?",
     "subhead": "A distinctive dining concept with reported overseas sales.",
     "copy": "SOOKDAL brings together three compelling reasons to visit: carefully selected beef, signature Korean dishes and attentive table-side grilling. The 2024 results of a high-performing overseas restaurant provide a concrete point of reference for franchise discussions.",
@@ -459,7 +476,7 @@ window.REVIEW_PAGES = [
     "nav": "공급 및 현지 조달",
     "old": "원본 P.10 · P.13 MADE BY KOREANS · P.15 SUPPLY SUPPORT",
     "reviewBefore": "한국 소스 및 현지 조달 설명 분산",
-    "reviewAfter": "소스·로스터·기물·유니폼 초기 공급 및 현지 식재료 조달 계획",
+    "reviewAfter": "소스·로스터·기물·유니폼 공급 계획 / 현지 조달 / 기존 그릴링 이미지 활용",
     "headline": "Opening Supply & Local Sourcing",
     "subhead": "A recognizable SOOKDAL experience, adapted to your market.",
     "copy": "We are developing an opening supply package that brings together key elements of the SOOKDAL experience: signature Korean sauces, table grills, tableware and branded uniforms. Local sourcing is planned with each partner, taking market availability and import requirements into account.",
@@ -530,7 +547,7 @@ window.REVIEW_PAGES = [
     "nav": "개점 및 운영 지원",
     "old": "원본 P.7(03) · P.15 THE SUPPORT · P.16 THE MANUAL PACKAGE",
     "reviewBefore": "매뉴얼 및 지원 항목 개별 소개",
-    "reviewAfter": "입지·설계 → 메뉴·조달 → 교육 → 개점 → 지속 운영 5단계",
+    "reviewAfter": "보유 개점·운영 자료 기준 지원 5단계 / 기존 공간 이미지 활용",
     "headline": "Opening and Beyond",
     "subhead": "A structured approach to working with franchise partners.",
     "copy": "Our approach to partner support spans restaurant planning, menu and sourcing guidance, pre-opening training, launch preparation and ongoing operations. The aim is to prepare the local team for a consistent guest experience, from the kitchen to the table-side grill.",
@@ -614,7 +631,7 @@ window.REVIEW_PAGES = [
     "nav": "매장 모델",
     "old": "원본 P.14 · P.17 일부 / 신규 투자 페이지",
     "reviewBefore": "점포 규모 및 좌석 비교 지면 부재",
-    "reviewAfter": "주력 100평형 130석 / 소형 30평형 40석 개설 예시",
+    "reviewAfter": "주력 100평형 130석 / 소형 30평형 40석 예시 / 투자비 산정 항목 소개",
     "headline": "Find the Right SOOKDAL Format",
     "subhead": "A flagship restaurant or a compact urban location.",
     "copy": "The flagship concept offers a larger setting for group dining, while a compact concept provides an option for smaller sites. We review the proposed location, seating, equipment and opening requirements with the partner to develop an investment plan suited to the market.",
@@ -690,7 +707,7 @@ window.REVIEW_PAGES = [
     "nav": "파트너십",
     "old": "원본 P.14 · P.15 · P.17 MASTER LICENSE BUSINESS MODEL",
     "reviewBefore": "개점 과정·지원·계약 구조 분산",
-    "reviewAfter": "국가·도시·입지·운영 경험 기반 MF 출점 상담 제안",
+    "reviewAfter": "국가·도시·입지·운영 경험 기반 MF 출점 상담 / 공식 웹사이트 연결",
     "headline": "Bring SOOKDAL to Your Market",
     "subhead": "International master franchise opportunities.",
     "copy": "We welcome conversations with experienced local operators and business partners interested in introducing SOOKDAL to their market. Share your development goals, operating experience and proposed location, and let’s explore a restaurant format and opening plan suited to your market.",
@@ -1009,8 +1026,8 @@ window.REVIEW_EVIDENCE = [
   },
   {
     "id": "E19",
-    "date": "예정",
-    "claim": "캄보디아 시장 진출 예정",
+    "date": "2026년 예정",
+    "claim": "2026년 캄보디아 시장 진출 예정",
     "type": "회사 계획",
     "reason": "개점 시점 확정 전 예정 시장으로 표기합니다.",
     "sources": []
