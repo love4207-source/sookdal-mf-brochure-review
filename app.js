@@ -8,7 +8,7 @@
   const pad = n => String(n).padStart(2, '0');
   function read(key) { try { return localStorage.getItem(prefix + key) || ''; } catch (_) { return ''; } }
   function persist(key, value) { try { localStorage.setItem(prefix + key, value); } catch (_) {} }
-  function photo(i) {return `<figure class="photo-card" tabindex="0" role="button" aria-label="${esc(i[1])} 자세히 보기" data-image="${esc(i[0])}" data-caption="${esc(i[1]+' · '+i[2])}"><img loading="lazy" src="assets/${esc(i[0])}.jpg" alt="${esc(i[1])}"><figcaption><b>${esc(i[1])}</b><span>${esc(i[2])}</span></figcaption></figure>`;}
+  function photo(i) {return `<figure class="photo-card" tabindex="0" role="button" aria-label="${esc(i[1])} 자세히 보기" data-image="${esc(i[0])}" data-caption="${esc(i[1]+' · '+i[2]+' · 원본: '+(window.REVIEW_ASSET_ORIGINS[i[0]]||'보유 이미지'))}"><img loading="lazy" src="assets/${esc(i[0])}.jpg" alt="${esc(i[1])}"><figcaption><b>${esc(i[1])}</b><span>${esc(i[2])}</span><small class="asset-ref">원본: ${esc(window.REVIEW_ASSET_ORIGINS[i[0]] || "보유 이미지")}</small></figcaption></figure>`;}
   function renderPage(p) {
     const num = pad(p.n);
     const refs = (p.evidence || []).map(e=>`<a href="#${esc(e)}" title="웹 근거 ${esc(e)} 보기">${esc(e)}</a>`).join('');
@@ -48,3 +48,4 @@
   const cards=[...document.querySelectorAll('.page-card')];
   if('IntersectionObserver' in window){const ob=new IntersectionObserver(entries=>{entries.filter(e=>e.isIntersecting).forEach(e=>{navs.forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+e.target.id)));});},{rootMargin:'-13% 0px -64% 0px',threshold:0});cards.forEach(c=>ob.observe(c));}
 })();
+

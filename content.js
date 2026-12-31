@@ -137,3 +137,10 @@ window.REVIEW_EVIDENCE = [
 ];
 
 
+window.REVIEW_ASSET_ORIGINS = {
+  'beef-cut-one':'DSC08080.JPG', 'beef-cut-two':'DSC08075.JPG', 'beef-cut-three':'DSC08106.JPG', 'beef-thin-slices':'DSC08119.JPG',
+  'brand-logo':'숙달돼지 로고-02.jpg', 'cover-table':'SOOKDAL 2027 · P.5 / P.11', 'cream-rice-dish':'DSC08115.JPG',
+  'garlic':'기본 마늘.JPG', 'heritage-table':'DSC01621.JPG', 'meal-variety':'DSC01104.JPG', 'soup':'해물 된장찌개.JPG',
+  'space-exterior':'SOOKDAL 2027 · P.8', 'space-interior':'SOOKDAL 2027 · P.8', 'table-setting-archive':'4인테이블 셋팅.jpg',
+  'tableside-grill':'SOOKDAL 2027 · P.7 / P.9', 'thailand-archive':'태국 매장 페이지.png', 'wasabi':'기본 와사비.JPG', 'wrap-greens':'기본 쌈.JPG'
+};
